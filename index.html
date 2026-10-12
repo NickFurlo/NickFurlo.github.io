@@ -1,1255 +1,411 @@
 <!DOCTYPE html>
-<!--[if lt IE 7 ]><html class="ie ie6" lang="en"> <![endif]-->
-<!--[if IE 7 ]><html class="ie ie7" lang="en"> <![endif]-->
-<!--[if IE 8 ]><html class="ie ie8" lang="en"> <![endif]-->
-<!--[if (gte IE 9)|!(IE)]><!-->
 <html lang="en">
-<!--<![endif]-->
-
 <head>
-
-<!-- Basic Page Needs
-  ================================================== -->
-<meta charset="utf-8">
-<title>Nick Furlo</title>
-<meta name="description" content="">
-<meta name="author" content="Nick Furlo">
-
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-
-<!-- CSS
-  ================================================== -->
-
-<link rel="stylesheet" href="stylesheets/animate.css">
-<link rel="stylesheet" href="stylesheets/layout.css">
-<link rel="stylesheet" href="stylesheets/responsive.css">
-<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
-
-<link rel="stylesheet" type="text/css" href="image_gallery/css/jquery.fancybox.css">
-<link rel="stylesheet" href="image_gallery/css/styles.css">
-    
-<link href="http://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" rel="stylesheet">
-
- <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-    <!-- Include all compiled plugins (below), or include individual files as needed -->
-    <script src="bootstrap/js/bootstrap.min.js"></script>
-
- 
-
-<!--[if IE 7]>
-        <link rel="stylesheet" type="text/css" href="stylesheets/ie7.css">
-<![endif]-->
-<!--[if lt IE 9]>
-        <script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
-    <![endif]-->
-
-<!-- Favicons
-    ================================================== -->
-<link rel="shortcut icon" href="img/favicon.png">
-
-
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nick Furlo | Developer, Infrastructure Engineer, Researcher</title>
+  <meta name="description" content="Nick Furlo is a systems engineer, developer, published HCI researcher, and Trap-Neuter-Return program director. CSCW 2021 Best Paper and Impact Recognition award winner, with an M.S. in Computer Science from Oakland University.">
+  <meta name="author" content="Nick Furlo">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0c0e0b">
+  <meta property="og:title" content="Nick Furlo">
+  <meta property="og:description" content="Developer, infrastructure engineer, published academic author, and animal welfare specialist.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nickfurlo.com/">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<!-- Primary Page Layout
-    ================================================== --> 
-     <!-- Start  Mobile & Tab Header-->
-    <div class="rzm_mobile_header col-sm-12 col-xs-12 hidden-lg hidden-md">
-        <div class="mob_nav  navbar navbar-inverse navbar-fixed-top" id="slide-nav">
-            
-            <div class="navbar-header">
-                 <a class="navbar-toggle"></a>
-             </div>
-
-             <div id="slidemenu" class="navbar-default navbar-inverse">
-                    <ul class="nav navbar-nav primary">
-               
-                    <li><a href="#about-me">About Me</a></li>
-                   <!-- <li><a href="#portfolio">Portfolio</a></li>-->
-                    <li><a href="#publications-and-Research">Publications</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#resume">Resume</a></li>
-
-                    <!--<li><a href="#testimonial">Testimonial</a></li>
-                    <li><a class="contact-form" href="#contact">Contact</a></li>-->
-                    
-                  </ul>
-             </div>
-        </div>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Nick Furlo, back to top">Nick Furlo</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-label">Menu</span>
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
     </div>
-  
-    <!-- End  Mobile & Tab Header-->
-   <!-- Start outside-header -->
-<div class="rzm_outside-header" id="home">
- 
-  
-</div>
-<!-- End outside-header -->
-<!-- Start Outside Main -->
+  </header>
 
-<div class="outside-main" id="page-content">
-  
-  <!-- Start Main Container -->
-  <div class="container">
-    <div class="row">
-        <div class="col-md-3 col-sm-12 rzm_profile_nav">
-            <div class="sticky">
-           <div class="logo">
-            <img src="img/square_profile_photo.png" alt="profile_photo" class="img-responsive img-circle">
-           </div>
-             <!-- Start primary navigation -->
-          <div class="rzm_main_menu hidden-sm hidden-xs">
-              <ul class="primary">
-           
-                <li class="first"><a href="#about-me">About Me</a></li>
-                <li><a href="#publications-and-Research">Publications</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#resume">Resume</a></li>
-                <li><a href="#home" class="go_to_top">Top <i class="fa fa-arrow-up" aria-hidden="true"></i></a></li>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <p class="eyebrow">Developer · Infrastructure Engineer · Researcher · Animal Welfare</p>
+        <h1 id="hero-title">Hi, I'm Nick Furlo<span class="dot">.</span></h1>
+        <p class="lede">I build, maintain, and study the ways people use computer systems and infrastructure. Systems engineer by day, published HCI researcher by training, winner of a CSCW Best Paper award, and animal welfare specialist.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Get in touch</a>
+          <a class="btn btn-ghost" href="#research">Publications</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/nickfurlo/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://www.researchgate.net/profile/Nick-Furlo?ev=hdr_xprf" target="_blank" rel="noopener noreferrer">ResearchGate</a>
+          <a class="btn btn-ghost" href="https://dl.acm.org/profile/99659475209" target="_blank" rel="noopener noreferrer">ACM Digital Library</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="img/profile-1000.jpg" srcset="img/profile-500.jpg 500w, img/profile-1000.jpg 1000w" sizes="(max-width: 56rem) 50vw, 320px" width="1000" height="1156" alt="Nick rescuing a kitten from a tree">
+      </figure>
+    </section>
+
+    <!-- Highlights -->
+    <section class="wrap highlights" aria-label="Highlights">
+      <ul class="stats">
+        <li><strong>13+</strong><span>years in network engineering &amp; system administration</span></li>
+        <li><strong>7</strong><span>publications</span></li>
+        <li><strong>2</strong><span>awards for publications</span></li>
+        <li><strong>$20k+</strong><span>raised for charity</span></li>
+      </ul>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section wrap" aria-labelledby="about-title">
+      <p class="section-num" aria-hidden="true">01</p>
+      <div class="section-body">
+        <h2 id="about-title">About</h2>
+        <div class="prose">
+          <p>I recently earned my Master of Science in Computer Science from Oakland University. Across my graduate and undergraduate years I worked in the Human-Computer Interaction lab and led a research team of four. My thesis focused on designing online dating with a focus on user safety and AI-mediated communication.</p>
+          <p>I have spent over thirteen years in network engineering and system administration and 10 years of software engineering. I also have seven years of sales and customer service experience.</p>
+          <p>Today I'm a Systems Engineer at Rocket, and the Trap-Neuter-Return Program Director at Detroit Alley Cats, a volunteer-run animal welfare nonprofit. If you'd like to work together on infrastructure, software, user research, or animal welfare, <a href="mailto:nickbfurlo@gmail.com">send me an email</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section wrap" aria-labelledby="skills-title">
+      <p class="section-num" aria-hidden="true">02</p>
+      <div class="section-body">
+        <h2 id="skills-title">Skills</h2>
+        <div class="skill-grid">
+          <article class="skill-card">
+            <h3>Infrastructure &amp; Systems</h3>
+            <ul class="tags">
+              <li>Windows Server</li><li>Active Directory</li><li>Group Policy</li><li>DNS / DHCP</li><li>RADIUS &amp; VPN</li><li>Firewalls &amp; switching</li><li>Wi-Fi (Ubiquiti)</li><li>Technical documentation</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Software Development</h3>
+            <ul class="tags">
+              <li>Python</li><li>Flask</li><li>Selenium</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Android</li><li>AWS EC2</li><li>Node-RED</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Research &amp; Design</h3>
+            <ul class="tags">
+              <li>Qualitative research</li><li>Participatory design</li><li>Grounded theory</li><li>Surveys (Qualtrics)</li><li>Figma &amp; Adobe XD</li><li>Usability testing</li><li>Requirements engineering</li><li>UML &amp; data modeling</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Practice</h3>
+            <ul class="tags">
+              <li>Agile Scrum</li><li>Volunteer program management</li><li>Animal welfare (TNR)</li><li>Technical &amp; academic writing</li><li>Team leadership</li><li>Staff training</li><li>Jira</li><li>Live-stream production</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section wrap" aria-labelledby="experience-title">
+      <p class="section-num" aria-hidden="true">03</p>
+      <div class="section-body">
+        <h2 id="experience-title">Experience</h2>
+        <ol class="timeline">
+          <li class="entry current">
+            <p class="entry-date">Mar 2026 – Present</p>
+            <div>
+              <h3>Trap-Neuter-Return Program Director</h3>
+              <p class="entry-org">Detroit Alley Cats · Volunteer leadership role</p>
+              <ul class="entry-points">
+                <li>Lead a volunteer team of about 25 and manage all logistics of the Trap-Neuter-Return program.</li>
+                <li>Meet with colony caretakers, schedule clinic appointments, and coordinate trapping.</li>
+                <li>Oversee care for cats before and after surgery, and their release after recovery.</li>
+                <li>Keep complete records on every colony and cat.</li>
+                <li>Designed, implemented, and maintain a dedicated web app for tracking program data.</li>
+                <li>Facilitated the trapping of over 200 stray cats in Detroit for Trap-Neuter-Return.</li>
+                <li>Conducted fundraising events including comedy shows, online video game streaming, in-person canvassing at events, and running merchandise and information booths at street fairs.</li>
               </ul>
-              <!--
-              <div class="social_nav">
-               <a href=""><i class="fa fa-facebook" aria-hidden="true"></i></a>
-               <a href=""><i class="fa fa-twitter" aria-hidden="true"></i></a>
-               <a href=""><i class="fa fa-behance" aria-hidden="true"></i></a>
-               <a href=""><i class="fa fa-dribbble" aria-hidden="true"></i></a>
-              </div>-->
-          </div>
-          <!-- End Primary navigation -->
-        </div>
-    
-        </div>
-    
-    <div class="clearfix"></div>
-    <!-- Start Profile Section -->
-    <section class="col-md-9 col-sm-12 col-xs-12 col-md-offset-3 first profile rez_about">
-      <div class="rez_top_title">
-            <h1>Hi, My name is Nick Furlo</h1>
-            <p>I am a UX Researcher, UX Designer, and Network Engineer. Let's build something together!</p>
+            </div>
+          </li>
+          <li class="entry current">
+            <p class="entry-date">Jan 2024 – Present</p>
+            <div>
+              <h3>Systems Engineer</h3>
+              <p class="entry-org">Rocket</p>
+              <ul class="entry-points">
+                <li>Manage Windows Remote Desktop Services environments used by over 2,000 team members across seven companies.</li>
+                <li>Deploy software with Microsoft Endpoint Configuration Manager and automate administration with PowerShell and PowerShell Universal.</li>
+                <li>Build monitoring, alerting, and host-health dashboards with Dynatrace and PagerDuty.</li>
+                <li>Created a PowerShell module for internal use to automate and simplify administration of complex Windows RDS infrastructure.</li>
+                <li>Final escalation point for Windows device issues, performing root cause analysis.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="entry-date">Nov 2021 – Dec 2023</p>
+            <div>
+              <h3>Senior Support Engineer</h3>
+              <p class="entry-org">Red Level Group</p>
+              <ul class="entry-points">
+                <li>Level 3 help desk engineer and final escalation point for over 250 clients around the globe.</li>
+                <li>Managed firewalls, switches, wireless, VMware, Windows servers (Active Directory, Group Policy, RADIUS, DNS, DHCP, IIS, VPN), Microsoft 365 and Azure, and Avaya phones for 100+ users.</li>
+                <li>Automated tasks with PowerShell, documented processes in IT Glue, and trained new help desk hires.</li>
+                <li>Completed a domain migration of all user hardware for two merging clients with remote users, and made on-site visits for network and workstation maintenance.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="entry-date">May 2019 – May 2023</p>
+            <div>
+              <h3>Human-Computer Interaction Researcher</h3>
+              <p class="entry-org">Oakland University, School of Engineering and Computer Science</p>
+              <ul class="entry-points">
+                <li>Authored and published peer-reviewed papers at CSCW, CHI, PACM HCI and more, with over 200 citations and over 14,000 downloads on the ACM Digital Library.</li>
+                <li>Awarded the CSCW 2021 Best Paper Award and the CSCW 2021 Impact Recognition Award.</li>
+                <li>Led a research team of three to five people using Agile Scrum.</li>
+                <li>Ran interviews, focus groups, and participatory design sessions with vulnerable populations, and analyzed them with grounded theory.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="entry-date">Sep 2020 – Present</p>
+            <div>
+              <h3>Volunteer Senior Broadcast Engineer</h3>
+              <p class="entry-org">Powerhouse, Horror-ible Games &amp; Licenseathon Charity Marathons</p>
+              <ul class="entry-points">
+                <li>Lead teams of 5–12 people running live streams of up to 72 hours.</li>
+                <li>Trained staff on OBS, Node-RED dashboards, and moderation tooling, and redesigned the moderation dashboard's user flows.</li>
+                <li>Helped raise over $15,000 for charity across six marathons.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="entry-date">Mar 2021 – Jul 2021</p>
+            <div>
+              <h3>Network Engineer &amp; UX Design Consultant</h3>
+              <p class="entry-org">Whisker</p>
+              <ul class="entry-points">
+                <li>Managed Active Directory, Group Policy, DNS, DHCP, NAS, RADIUS, and VPN servers.</li>
+                <li>Redesigned the IP addressing scheme and moved DHCP to Windows Server; provisioned RADIUS for VPN and Wi-Fi authentication.</li>
+                <li>Documented the network and servers in Jira, and helped simplify user flows in a mobile app with over 300,000 users.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="entry-date">Apr 2018 – Dec 2019</p>
+            <div>
+              <h3>Information Technology Intern</h3>
+              <p class="entry-org">Oakland University Career Services</p>
+              <ul class="entry-points">
+                <li>Built a virtual internship environment to replace paper records, then trained non-technical staff to run it.</li>
+                <li>Automated browser tasks with Python and Selenium and built Looker datasets for staff and public dashboards.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="entry-date">Oct 2017 – Apr 2018</p>
+            <div>
+              <h3>Technology Services Intern</h3>
+              <p class="entry-org">Plante Moran</p>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="entry-date">Sep 2015 – Oct 2017</p>
+            <div>
+              <h3>System Administrator</h3>
+              <p class="entry-org">Oakland University, School of Engineering and Computer Science</p>
+            </div>
+          </li>
+        </ol>
+
+        <h3 class="subhead">Education</h3>
+        <ul class="edu">
+          <li>
+            <p class="entry-date">Completed 2023</p>
+            <div><h4>M.S. Computer Science, Human-Computer Interaction</h4><p class="entry-org">Oakland University, Rochester, MI</p></div>
+          </li>
+          <li>
+            <p class="entry-date">Dec 2019</p>
+            <div><h4>B.S. Computer Science, HCI &amp; System Administration</h4><p class="entry-org">Oakland University, Rochester, MI</p></div>
+          </li>
+        </ul>
       </div>
-      <h1 class="title" id="about-me">About Me</h1>
-     
-      <!-- Start About section -->
-      <div class="col-md-12 col-sm-12 col-xs-12  omega  about">
-        <p class="about_info">I recently graduated with my Master of Science degree in Computer Science from Oakland University. During my graduate and undergraduate degrees at OU I worked in the HCI lab and led a research team of four. My thesis focused on optimizing dating applications for user safety. I have over four years of Human Computer Interaction research experience, thirteen years experience in network engineering and system administration, and seven years of sales and customer service experience.<br><br>
-
- If you want to hire or contract me to improve the user experience of your product, please send me an <a href="mailto:nickbfurlo@gmail.com">email</a>. </p>
-    
-        <div class="rzm_progress_bar">
-            <h4>Qualitative Research</h4>
-            <small class="pull-right rzm_perchantage">95%</small>
-            <div class="progress">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="95" style="width:5%;">
-                    <span class="sr-only">95% Complete</span>
-                  </div>
-            </div>
-        </div><!--Progress Item Two-->
-
-               <div class="rzm_progress_bar">
-            <h4>Participatory Design</h4>
-            <small class="pull-right rzm_perchantage">95%</small>
-            <div class="progress">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="95" style="width: 10%;">
-                    <span class="sr-only">95% Complete</span>
-                  </div>
-            </div>
-       </div><!--Progress Item five-->
-        <div class="rzm_progress_bar">
-            <h4>Technical & Academic Writing</h4>
-            <small class="pull-right rzm_perchantage">95%%</small>
-            <div class="progress">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="95" style="width: 10%;">
-                    <span class="sr-only">95% Complete</span>
-                  </div>
-            </div>
-        </div>
-
-<!--Progress Item One-->    
-        <div class="rzm_progress_bar">
-            <h4>Adobe XD</h4>
-            <small class="pull-right rzm_perchantage">90%</small>
-            <div class="progress">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="50" style="width:10%;">
-                    <span class="sr-only">90% Complete</span>
-                  </div>
-            </div>
-        </div>
-
-        <!--Progress Item One-->    
-        <div class="rzm_progress_bar">
-            <h4>Figma</h4>
-            <small class="pull-right rzm_perchantage">80%</small>
-            <div class="progress">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="50" style="width:10%;">
-                    <span class="sr-only">80% Complete</span>
-                  </div>
-            </div>
-        </div>
-
-
- </div>
-
-
-        <!--Progress Item three-->
-
-        <div class="rzm_progress_bar">
-            <h4>Qualtrics</h4>
-            <small class="pull-right rzm_perchantage">90%</small>
-            <div class="progress">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="90" style="width:10%;">
-                    <span class="sr-only">90% Complete</span>
-                  </div>
-            </div>
-        </div><!--Progress Item three--
-    
-        <div class="rzm_progress_bar">
-            <h4>Agile Scrum</h4>
-            <small class="pull-right rzm_perchantage">95%</small>
-            <div class="progress">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="95" style="width: 10%;">
-                    <span class="sr-only">95% Complete</span>
-                  </div>
-            </div>
-        </div><!--Progress Item three-->
-    
-        <div class="rzm_progress_bar">
-            <h4>Network Administration</h4>
-           <small class="pull-right rzm_perchantage">95%</small>
-            <div class="progress">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="95" style="width: 10%;">
-                    <span class="sr-only">95% Complete</span>
-                  </div>
-            </div>
-        </div><!--Progress Item four-->
-        
-          <div class="rzm_progress_bar">
-            <h4>Software Engineering</h4>
-            <small class="pull-right rzm_perchantage">80%</small>
-            <div class="progress">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="80" style="width: 10%;">
-                    <span class="sr-only">80% Complete</span>
-                  </div>
-            </div>
-       </div><!--Progress Item four-->
-
-      </div>
-      
-      <!-- End About -->
-      
-      <div class="clear">
-      </div>
-      
     </section>
-    <!-- End About section -->
-   
-    
-    
 
-  <section class="col-md-9 col-sm-12 col-xs-12 col-md-offset-3 rzm_experience" id="publications-and-Research">
-      <h1 class="title">Publications and Research</h1>
-      <div id="publications">
-          <div id="rzm_timeline">
-            
-        <div class="row rzm_timeline-movement">
-        
-            <div class="rzm_timeline-badge">    
-            </div>
-        
-        
-            <div class="col-sm-6 col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>May 2023</li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6 col-xs-12  rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul active">
-                                <li><span class="rzm_importo">Designing Dating Apps For Sexual Violence Prevention And Consent Mediation Through The Promotion Of Wanted Experiences</span></li>
-                                <li><span class="rzm_causale">Master's Thesis</span> </li>
-                                <li><span class="rzm_causale">Oakland University</span> </li>
-                                <li><span class="rzm_causale"><a href="papers/DESIGNING DATING APPS FOR SEXUAL VIOLENCE PREVENTION AND CONSENT MEDIATION THROUGH THE PROMOTION OF WANTED EXPERIENCES.pdf">Download</a></span> </li>
-
-                                
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
+    <!-- Projects -->
+    <section id="projects" class="section wrap" aria-labelledby="projects-title">
+      <p class="section-num" aria-hidden="true">04</p>
+      <div class="section-body">
+        <h2 id="projects-title">Projects</h2>
+        <div class="card-grid">
+          <article class="card featured-card">
+            <p class="card-meta"><span class="badge">Featured</span> 2026 · Design, engineering, and maintenance</p>
+            <h3>Detroit Alley Cats TNR Web App</h3>
+            <p>A mobile-first web app that runs the Detroit Alley Cats Trap-Neuter-Return program. Approved volunteers find and sign up for jobs (trapping, transport, holding care, and returns), and admins use it to run the program. It replaces a shared spreadsheet and a wiki database. I designed it, led the build, and maintain it.</p>
+            <ul class="card-points">
+              <li>Job scheduling and sign-ups with list and calendar views, filters, and "train me" requests.</li>
+              <li>Emailed calendar invites, reminders, and change notices, plus a personal calendar feed.</li>
+              <li>Colony pages with maps, safety context, and a "needs attention" view.</li>
+              <li>A cat database with photos, and an equipment inventory.</li>
+              <li>Post-job reports with photos, comments, and @mentions.</li>
+              <li>An in-app guide library and a first-run tour.</li>
+              <li>Built with security and privacy in mind: passwordless sign-in, server-side privacy rules, photo metadata stripping, and a full security audit with fixes. Dark, high-contrast interface.</li>
+            </ul>
+            <ul class="tags">
+              <li>TypeScript</li><li>React</li><li>Vite</li><li>Hono</li><li>Cloudflare Workers</li><li>D1</li><li>R2</li><li>Zod</li><li>Vitest</li><li>GitHub Actions</li>
+            </ul>
+            <p class="card-links"><span class="coming-soon">Public GitHub repo coming soon...</span></p>
+          </article>
+          <article class="card">
+            <p class="card-meta">May 2022 · Design, engineering, and project management</p>
+            <h3>AVFlight Tools</h3>
+            <p>A tool for managing the critical data behind private airplane hangar leasing: leases, locations, planes, owners, and users.</p>
+            <ul class="card-points">
+              <li>Wrote user stories, flows, wireframes, and ER diagrams.</li>
+              <li>Designed the PostgreSQL schema and built the site with Flask, WTForms, and Flask-SQLAlchemy.</li>
+              <li>Hosted on an AWS EC2 instance with IIS and FastCGI.</li>
+            </ul>
+            <p class="card-links"><a href="projects/AVFlight_Mockup.pdf">Mockups (PDF)</a></p>
+          </article>
+          <article class="card">
+            <p class="card-meta">Sep 2019 – Dec 2019 · UX and Android development</p>
+            <h3>GrizzPark</h3>
+            <p>An Android app that shows students which parking spots are free in Oakland University's three largest lots, using Raspberry Pis with cameras and a machine learning model trained from scratch.</p>
+            <ul class="card-points">
+              <li>Built the app in IntelliJ against a parking database server.</li>
+              <li>Designed audio and visual displays of parking availability.</li>
+              <li>Shipped with a six-person team using Agile Scrum.</li>
+            </ul>
+            <p class="card-links"><a href="https://github.com/NickFurlo/GrizzParkAndroid">GitHub</a></p>
+          </article>
+          <article class="card">
+            <p class="card-meta">Apr 2018 – Dec 2019 · Design, engineering, and project management</p>
+            <h3>Impact Downloader</h3>
+            <p>A fully automated tool that generates any number of Looker queries, downloads the data, renames the files, and sorts them into folders on a network or local drive.</p>
+            <ul class="card-points">
+              <li>Automated Looker in Handshake with Python and Selenium.</li>
+              <li>Wrote the Looker queries for complex datasets.</li>
+            </ul>
+            <p class="card-links"><a href="https://github.com/NickFurlo/HandshakeImpactDownloader">GitHub</a><a href="https://github.com/NickFurlo/Autohandshake-Impact-Downloader">Rewrite</a></p>
+          </article>
+          <article class="card">
+            <p class="card-meta">Oct 2022 · Lead designer</p>
+            <h3>ACME Reporting Scheduler</h3>
+            <p>A tool for scheduling automated emails that contain business reports. I designed the user flows and the wireframes and mockups used in client presentations, all in Adobe XD.</p>
+            <p class="card-links"><a href="projects/ACME_Reporting_Scheduluer.pdf">Mockups (PDF)</a></p>
+          </article>
+          <article class="card">
+            <p class="card-meta">Sep 2022 · Lead designer</p>
+            <h3>Azure Security Score Dashboard</h3>
+            <p>A single dashboard for viewing the Azure Security Scores of many MSP/CSP clients. I worked with the development lead on user flows and produced the wireframes and mockups in Adobe XD.</p>
+            <p class="card-links"><a href="projects/Azure_Security_Score_Dashboard.pdf">Mockups (PDF)</a></p>
+          </article>
         </div>
-
-        <!--due -->
-        
-        <div class="row rzm_timeline-movement">
-        
-            <div class="rzm_timeline-badge ">    
-            </div>
-        
-        
-            <div class="col-sm-6 col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>April 2023</li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6  col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li><span class="importo"><a href=https://dl.acm.org/doi/10.1145/3544548.3580911> Online Dating as Context to Design Sexual Consent Technology with Women and LGBTQ+ Stakeholders</a></span></li>
-                                <li><span class="rzm_causale">Principal Investigator, Second Author</span> </li>
-                                <li><span class="rzm_causale">The ACM CHI Conference on Human Factors in Computing Systems</span> </li>
-                                <li><span class="rzm_causale"><a href="papers/Online Dating as Context to Design Sexual Consent Technology.pdf">Download</a></span> </li>
-                                </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        </div>
-
-<!--due -->
-        
-        <div class="row rzm_timeline-movement">
-        
-            <div class="rzm_timeline-badge ">    
-            </div>
-        
-        
-            <div class="col-sm-6 col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>April 2022</li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6  col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li><span class="importo"><a href=https://arxiv.org/abs/2204.00691>Human-AI Interaction for User Safety in Social Matching Apps: Involving Marginalized Users in Design</a></span></li>
-                                <li><span class="rzm_causale">Second Author</span> </li>
-                                <li><span class="rzm_causale"> Artificially Intelligent Technology for the Margins workshop at the 2021 ACM CHI Conference on Human Factors in Computing Systems</span></li>
-                                <li><span class="rzm_causale"><a href="papers/Human-AI Interaction for User Safety in Social Matching Apps - Involving Marginalized Users in Design.pdf">Download</a></span> </li>
-                                </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-        <!--due -->
-        
-        <div class="row rzm_timeline-movement">
-        
-            <div class="rzm_timeline-badge ">    
-            </div>
-        
-        
-            <div class="col-sm-6 col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>October 2021</li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6  col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li><span class="importo"><a href=https://dl.acm.org/doi/10.1145/3462204.3481770>Rethinking Dating Apps as Sexual Consent Apps: A New Use Case for AI-Mediated Communication</a></span></li>
-                                <li><span class="rzm_causale">Principal Investigator, First Author</span> </li>
-                                <li><span class="rzm_causale">Companion Publication of the 2021 Conference on Computer Supported Cooperative Work and Social Computing</span> </li>
-                                <li><span class="rzm_causale"><a href="papers/Rethinking Dating Apps as Sexual Consent Apps - A New Use Case for AI-Mediated Communication.pdf">Download</a></span> </li>
-
-                                </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        </div>
-
-
-<!--Expeeience Item two-->
-<div class="row rzm_timeline-movement">
-        
-            <div class="rzm_timeline-badge">    
-            </div>
-        
-        
-            <div class="col-sm-6 col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>April 2021</li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6  col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li><span class="importo"><a href=https://dl.acm.org/doi/10.1145/3449288>Computer-Mediated Consent to Sex: The Context of Tinder</a></span></li>
-                                <li><span class="rzm_causale">Second Author</span> </li>
-                                <li><img src="img/trophy.png" alt=""><span class="rzm_causale"><a href="https://programs.sigchi.org/cscw/2021/program/content/64017" target="_blank" rel="noopener noreferrer"> CSCW 2021 Best Paper Award</a></span></li>
-                                <li><img src="img/trophy.png" alt=""><span class="rzm_causale"><a href="https://programs.sigchi.org/cscw/2021/program/content/64017" target="_blank" rel="noopener noreferrer"> CSCW 2021 Impact Recognition Award</a></span></li>
-                                <li><span class="rzm_causale">Proceedings of the ACM on Human-Computer Interaction</span> </li>
-                                <li><span class="rzm_causale"><a href="papers/Computer-Mediated Consent to Sex - The Context of Tinder.pdf">Download</a></span> </li>
-                                <li><span class="rzm_causale"><a href="https://www.youtube.com/watch?v=1UAr6ApdZAc">Conference Presentation</a></span> </li>
-                               
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-            
-  </div>
-<!--expereince Item three-->
-<div class="row rzm_timeline-movement">
-        
-            <div class="rzm_timeline-badge">    
-            </div>
-        
-        
-            <div class="col-sm-6  rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>October 2020</li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6  rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li><span class="importo"><a href=https://dl.acm.org/doi/10.1145/3415208>Supporting Women in Online Dating with a Messaging Interface that Improves their Face-to-Face Meeting Decisions</a></span></li>
-                                <li><span class="rzm_causale">Co-author</span> </li>
-                                <li><span class="rzm_causale">Conference on Computer-Supported Cooperative Work and Social Computing</span> </li>
-                                <li><span class="rzm_causale"><a href="papers/Supporting Women in Online Dating with a Messaging Interface that Improves their Face-to-Face Meeting Decisions.pdf">Download</a></span> </li>
-                               
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-            
-        </div>
-<!--expereince Item four-->
-<div class="row rzm_timeline-movement">
-        
-            <div class="rzm_timeline-badge">    
-            </div>
-        
-        
-            <div class="col-sm-6  rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>October 2019</li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6  rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li><span class="importo"><a href=https://dl.acm.org/doi/10.1145/3341215.3356271>Towards a Taxonomy of Social VR Application Design</a></span></li>
-                                <li><span class="rzm_causale">Co-author</span> </li>
-                                <li><span class="rzm_causale">The Annual Symposium on Computer-Human Interaction in Play</span> </li>
-                                <li><span class="rzm_causale"><a href="papers/Towards a Taxonomy of Social VR Application Design.pdf">Download</a></span> </li>
-                               
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-            
-        </div>
-<!--expereince Item Five-->
-    
-        </div>
+        <p class="more"><a href="https://github.com/NickFurlo">More on GitHub <span aria-hidden="true">→</span></a></p>
       </div>
-  </section>
+    </section>
 
-   <!-- Start Experience section -->
-    <section class="col-md-9 col-sm-12 col-xs-12 col-md-offset-3 rzm_experience" id="experience">
-      <h1 class="title">Technical Experience</h1>
-      <div id="rzm_timeline">
-        <div class="row rzm_timeline-movement">
-         <div class="rzm_timeline-badge active_box">    
+    <!-- Research -->
+    <section id="research" class="section wrap" aria-labelledby="research-title">
+      <p class="section-num" aria-hidden="true">05</p>
+      <div class="section-body">
+        <h2 id="research-title">Publications &amp; Research</h2>
+        <p class="section-intro">My research looks at how dating apps can help prevent sexual violence by supporting consent, working directly with women and LGBTQ+ stakeholders.</p>
+        <ol class="pubs">
+          <li class="pub">
+            <p class="pub-date">May 2023</p>
+            <div>
+              <h3>Designing Dating Apps for Sexual Violence Prevention and Consent Mediation Through the Promotion of Wanted Experiences</h3>
+              <p class="pub-meta">Master's thesis · Oakland University</p>
+              <p class="card-links"><a href="papers/DESIGNING DATING APPS FOR SEXUAL VIOLENCE PREVENTION AND CONSENT MEDIATION THROUGH THE PROMOTION OF WANTED EXPERIENCES.pdf">PDF</a></p>
             </div>
-            
-        
-        
-            <div class="col-sm-6 col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>January 2024 - Present </li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
+          </li>
+          <li class="pub">
+            <p class="pub-date">Apr 2023</p>
+            <div>
+              <h3>Online Dating as Context to Design Sexual Consent Technology with Women and LGBTQ+ Stakeholders</h3>
+              <p class="pub-meta">Second author, principal investigator · ACM CHI Conference on Human Factors in Computing Systems</p>
+              <p class="card-links"><a href="https://dl.acm.org/doi/10.1145/3544548.3580911">ACM Digital Library</a><a href="papers/Online Dating as Context to Design Sexual Consent Technology with Women and LGBTQ+ Stakeholders.pdf">PDF</a></p>
             </div>
-        
-            <div class="col-sm-6  col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li><span class="importo">Rocket Companies</span></li>
-                                <li><span class="rzm_causale">Systems Engineer</span> </li>
-                                </ul>
-                        </div>
-        
-                    </div>
-                </div>
+          </li>
+          <li class="pub">
+            <p class="pub-date">Apr 2022</p>
+            <div>
+              <h3>Human-AI Interaction for User Safety in Social Matching Apps: Involving Marginalized Users in Design</h3>
+              <p class="pub-meta">Second author · Artificially Intelligent Technology for the Margins workshop, ACM CHI 2021</p>
+              <p class="card-links"><a href="https://arxiv.org/abs/2204.00691">arXiv</a><a href="papers/Human-AI Interaction for User Safety in Social Matching Apps - Involving Marginalized Users in Design.pdf">PDF</a></p>
             </div>
-        </div>
-<!-------------->
-<div class="row rzm_timeline-movement">
-        
-    <div class="rzm_timeline-badge">    
+          </li>
+          <li class="pub">
+            <p class="pub-date">Oct 2021</p>
+            <div>
+              <h3>Rethinking Dating Apps as Sexual Consent Apps: A New Use Case for AI-Mediated Communication</h3>
+              <p class="pub-meta">First author, principal investigator · Companion Publication of CSCW 2021</p>
+              <p class="card-links"><a href="https://dl.acm.org/doi/10.1145/3462204.3481770">ACM Digital Library</a><a href="papers/Rethinking Dating Apps as Sexual Consent Apps - A New Use Case for AI-Mediated Communication.pdf">PDF</a></p>
+            </div>
+          </li>
+          <li class="pub featured">
+            <p class="pub-date">Apr 2021</p>
+            <div>
+              <h3>Computer-Mediated Consent to Sex: The Context of Tinder</h3>
+              <p class="pub-meta">Second author · Proceedings of the ACM on Human-Computer Interaction (CSCW)</p>
+              <ul class="awards">
+                <li><span aria-hidden="true">🏆</span> <a href="https://programs.sigchi.org/cscw/2021/program/content/64017">CSCW 2021 Best Paper Award</a></li>
+                <li><span aria-hidden="true">🏆</span> <a href="https://programs.sigchi.org/cscw/2021/program/content/64017">CSCW 2021 Impact Recognition Award</a></li>
+              </ul>
+              <p class="card-links"><a href="https://dl.acm.org/doi/10.1145/3449288">ACM Digital Library</a><a href="papers/Computer-Mediated Consent to Sex - The Context of Tinder.pdf">PDF</a><a href="https://www.youtube.com/watch?v=1UAr6ApdZAc">Conference talk</a></p>
+            </div>
+          </li>
+          <li class="pub">
+            <p class="pub-date">Oct 2020</p>
+            <div>
+              <h3>Supporting Women in Online Dating with a Messaging Interface that Improves their Face-to-Face Meeting Decisions</h3>
+              <p class="pub-meta">Co-author · Conference on Computer-Supported Cooperative Work and Social Computing</p>
+              <p class="card-links"><a href="https://dl.acm.org/doi/10.1145/3415208">ACM Digital Library</a><a href="papers/Supporting Women in Online Dating with a Messaging Interface that Improves their Face-to-Face Meeting Decisions.pdf">PDF</a></p>
+            </div>
+          </li>
+          <li class="pub">
+            <p class="pub-date">Oct 2019</p>
+            <div>
+              <h3>Towards a Taxonomy of Social VR Application Design</h3>
+              <p class="pub-meta">Co-author · Annual Symposium on Computer-Human Interaction in Play (CHI PLAY)</p>
+              <p class="card-links"><a href="https://dl.acm.org/doi/10.1145/3341215.3356271">ACM Digital Library</a><a href="papers/Towards a Taxonomy of Social VR Application Design.pdf">PDF</a></p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section wrap contact" aria-labelledby="contact-title">
+      <p class="section-num" aria-hidden="true">06</p>
+      <div class="section-body">
+        <h2 id="contact-title">Let's build something together</h2>
+        <p class="section-intro">Hiring, contracting, or just want to say hi? Email is the best way to reach me.</p>
+        <p><a class="btn btn-primary" href="mailto:nickbfurlo@gmail.com">nickbfurlo@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Nick Furlo</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </div>
+  </footer>
 
-
-    <div class="col-sm-6 col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>November 2021 - December 2023 </li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6  col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li><span class="importo">Red Level Group</span></li>
-                                <li><span class="rzm_causale">Senior Support Engineer</span> </li>
-                                </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        </div>
-<!-------------------------------->
-<!-------------->
-<div class="row rzm_timeline-movement">
-        
-            <div class="rzm_timeline-badge">    
-            </div>
-        
-        
-            <div class="col-sm-6 col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>May 2019 - May 2023</li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6  col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li><span class="importo">Oakland University, School of Engineering and Computer Science</span></li>
-                                <li><span class="rzm_causale">Human Computer Interaction Researcher</span> </li>
-                                
-                               
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-            
-  </div>
-  <!-------------------------------->
-
-<div class="row rzm_timeline-movement">
-         <div class="rzm_timeline-badge">    
-            </div>
-            
-        
-        
-            <div class="col-sm-6 col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>September 2020 - Present</li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6  col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li><span class="importo">Powerhouse Charity Marathon, Horror-ible Games Charity Marathon, Licenseathon Charity Marathon</span></li>
-                                <li><span class="rzm_causale">Volunteer Senior Broadcast Engineer</span> </li>
-                                </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        </div>
-
-<div class="row rzm_timeline-movement">
-
-        <div class="rzm_timeline-badge">    
-            </div>
-        
-            <div class="col-sm-6 col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>March 2021 - July 2021 </li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6 col-xs-12  rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul active">
-                                <li><span class="rzm_importo">Whisker</span></li>
-                                <li><span class="rzm_causale">UX Design Consultant, Network Engineer </span> </li>
-                                
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>  
-            </div>      
-        <!--due -->
-        
-        
-<!--Expeeience Item two-->
-<div class="row rzm_timeline-movement">
-        
-            <div class="rzm_timeline-badge">    
-            </div>
-        
-        
-            <div class="col-sm-6 col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>April 2018 - December 2019 </li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6  col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li><span class="importo">Oakland University Career Services</span></li>
-                                <li><span class="rzm_causale">Information Technology Intern</span> </li>
-                               
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-            
-  </div>
-<!--expereince Item three-->
-<div class="row rzm_timeline-movement">
-        
-            <div class="rzm_timeline-badge">    
-            </div>
-        
-        
-            <div class="col-sm-6  rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>October 2017 - April 2018 </li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6  rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li><span class="importo">Plante Moran</span></li>
-                                <li><span class="rzm_causale">Technology Services Intern</span> </li>
-                               
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-            
-        </div>
-<!--expereince Item four-->
-<div class="row rzm_timeline-movement">
-        
-            <div class="rzm_timeline-badge">    
-            </div>
-        
-        
-            <div class="col-sm-6  rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>September 2015 - October 2017 </li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6  rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li><span class="importo">Oakland University School of Engineering and Computer Science</span></li>
-                                <li><span class="rzm_causale">System Administrator</span> </li>
-                               
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-            
-        </div>
-<!--expereince Item Five-->
-    
-        </div>
-
-</section>
-        <!--- Projects section -->
-    <section class="col-md-9 col-sm-12 col-xs-12 col-md-offset-3 rzm_experience" id="projects">
-      <h1 class="title">Projects</h1>
-      <div id="rzm_timeline">
-        
-        <div class="row rzm_timeline-movement">
-        
-            <div class="rzm_timeline-badge">    
-            </div>
-        
-        
-            <div class="col-sm-6 col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>October 2022</li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6 col-xs-12  rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul active">
-                                <li><span class="rzm_importo">ACME Reporting Scheduluer</span></li>
-                                <li><span class="rzm_causale">Lead Designer</span> </li>
-                                <li><span class="rzm_causale">A tool for scheduling automated emails containing business reports.</span> </li>
-                                <li><span class="rzm_causale"> <ul>
-                                                               <li>Worked with Development Lead to design user flows.</li>
-                                                               <li>Produced wireframes and mockups for client presentations and to inform development.</li>
-                                                               <li>All mockups produced using Adobe XD.</li>
-                                                               
-                                                               </ul>  </span> </li>
-                                <li><span class="rzm_causale"><a href="projects/ACME_Reporting_Scheduluer.pdf">Download Mockups</a></span> </li>
-
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row rzm_timeline-movement">
-        
-            <div class="rzm_timeline-badge">    
-            </div>
-        
-        
-            <div class="col-sm-6 col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>September 2022</li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6 col-xs-12  rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul active">
-                                <li><span class="rzm_importo">Azure Security Score Dashboard</span></li>
-                                <li><span class="rzm_causale">Lead Designer</span> </li>
-                                <li><span class="rzm_causale">A dashboard for viewing Azure Security Scores of many MSP/CSP clients in one place.</span> </li>
-                                <li><span class="rzm_causale"> <ul>
-                                                               <li>Worked with Development Lead to design user flows.</li>
-                                                               <li>Produced wireframes and mockups to inform development.</li>
-                                                               <li>All mockups produced using Adobe XD.</li>
-                                                               
-                                                               </ul>  </span> </li>
-                                <li><span class="rzm_causale"><a href="projects/Azure_Security_Score_Dashboard.pdf">Download Mockups</a></span> </li>
-
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row rzm_timeline-movement">
-        
-            <div class="rzm_timeline-badge">    
-            </div>
-        
-        
-            <div class="col-sm-6 col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>May 2022</li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6 col-xs-12  rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul active">
-                                <li><span class="rzm_importo">AVFlight Tools</span></li>
-                                <li><span class="rzm_causale">Lead Designer, Engineer, Developer, and Project Manager </span> </li>
-                                <li><span class="rzm_causale">A tool for interacting with critical data for AVFlight private airplane hangar leasing.</span> </li>
-                                <li><span class="rzm_causale"> <ul>
-                                                               <li>Designed, prototyped, and developed user interfaces for viewing, adding, and modifying lease, location, plane, owner, and user data.</li>
-                                                               <li>Conducted requirements engineering and developed planning artifacts such as user stories, user flows, UI wireframes, and database entity relationship diagrams.</li>
-                                                               <li>Designed and implemented a PostgeSQL database for storing data.</li>
-                                                               <li>Implemented the website using Flask, WTForms, Flask-SQLAlchemy, and CSS.</li>
-                                                               <li>All mockups produced using Figma.</li>
-                                                               </ul>  </span> </li>
-                                <li><span class="rzm_causale"><a href="projects/AVFlight_Mockup.pdf">Download Mockups</a></span> </li>
-
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        </div>
-
-<div class="row rzm_timeline-movement">
-        
-            <div class="rzm_timeline-badge">    
-            </div>
-        
-        
-            <div class="col-sm-6 col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>September 2019 - December 2019</li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6 col-xs-12  rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul active">
-                                <li><span class="rzm_importo">GrizzPark</span></li>
-                                <li><span class="rzm_causale">UX Designer, Android Developer </span> </li>
-                                <li><span class="rzm_causale">An Android application which can show students which parking spots are free across Oakland University's three largest parking lots using Raspberry Pi’s with cameras and a machine learning algorithm trained from scratch.</span> </li>
-                                <li><span class="rzm_causale"> <ul>
-                                                               <li>Created an Android application with IntelliJ that pulled parking information from a database server.</li>
-                                                               <li>Programmed and created mockups for a user interface to display parking information to the user through audio and visual representations for an Android application.</li>
-                                                               <li>Used Agile Scrum Methodology to complete project goals on time with six team members.</li>
-                                                               </ul>  </span> </li>
-                                <li><span class="rzm_causale"><a href="https://github.com/NickFurlo/GrizzParkAndroid">Android App Github</a></span> </li>
-
-
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-
-        <div class="row rzm_timeline-movement">
-        
-            <div class="rzm_timeline-badge">    
-            </div>
-        
-        
-            <div class="col-sm-6 col-xs-12 rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel credits">
-                            <ul class="rzm_timeline-panel-ul">
-                                <li>April 2018 - December 2019</li>
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        
-            <div class="col-sm-6 col-xs-12  rzm_timeline-item">
-                <div class="row">
-                    <div class="col-sm-offset-1 col-sm-11 col-xs-12">
-                        <div class="rzm_timeline-panel debits">
-                            <ul class="rzm_timeline-panel-ul active">
-                                <li><span class="rzm_importo">Impact Downloader</span></li>
-                                <li><span class="rzm_causale">Lead Designer, Engineer, Developer, and Project Manager </span> </li>
-                                <li><span class="rzm_causale">A fully automated application for generating  an arbitrary number of Looker queries, downloading the associated data, renaming the files, and sorting them into folders on a network or local drive.</span> </li>
-                                <li><span class="rzm_causale"> <ul>
-                                                               <li>Used Python and Selenium to automate generating and downloading data from Looker in Handshake.</li>
-                                                               <li>Used Python to appropriately name and copy data to network drives.</li>
-                                                               <li>Created Looker queries to accurately generate complex datasets</li>
-                                                               </ul>  </span> </li>
-                                <li><span class="rzm_causale"><a href="https://github.com/NickFurlo/HandshakeImpactDownloader">Github</a></span> </li>
-                                <li><span class="rzm_causale"><a href="https://github.com/NickFurlo/Autohandshake-Impact-Downloader">Rewrite Github</a></span> </li>
-
-
-                            </ul>
-                        </div>
-        
-                    </div>
-                </div>
-            </div>
-        </div>
-      </div>
-
-   <!-- Resume Button 
-
-        <div class="rzm_button" id="resume">
-            <a href="resume/Nick Furlo Resume.pdf" class="btn btn-sm btn-default"><i class="fa fa-download" aria-hidden="true"></i>Resume</a>
-        </div>
-    </section>
-   End Experience section -->
-       </section>
-
-   <!-- Start Client section --
-    <section class="col-md-9 col-sm-12 col-xs-12 col-md-offset-3 rzm_client" id="client">
-        <h1 class="title">Clients</h1>
-        <p>Had the privilege to work with companies such as Adobe, Udemy, Puma, Google, GravityPayments & more.</p>
-        <small>Also featured in Behance, SitePoint, Envato, DesignMag, Dribbble etc.</small>
-        <div class="rzm_client_img">
-            <img src="img/reebook.png" alt="" class="no_padding_left">
-            <img src="img/Cocacola.png" alt="">
-            <img src="img/adidas.png" alt="">
-            <img src="img/sony.png" alt="" class="no_padding_right">           
-        </div>
-    </section>
-   !-- End Client section --
-   !-- Start Testimonial section --
-    <section class="col-md-9 col-sm-12 col-xs-12 col-md-offset-3 rzm_Testimonial" id="testimonial">
-        <h1 class="title">Testimonial</h1>
-        <div class="rzm_testimonial_content">
-              <div id="carousel" class="carousel slide" data-ride="carousel"> !-- Indicators --
-                <ol class="carousel-indicators">
-                  <li data-target="#carousel" data-slide-to="0" class="active"></li>
-                  <li data-target="#carousel" data-slide-to="1"></li>
-                  <li data-target="#carousel" data-slide-to="2"></li>
-                </ol>
-                !-- Wrapper for slides --
-                <div class="carousel-inner">
-                  <div class="item active">
-                    <div class="row">
-                      <div class="col-xs-12">
-                        <div class="thumbnail adjust1">
-                          <div class="col-md-2 col-sm-2 col-xs-12"> <img class="media-object img-rounded img-responsive img-circle" src="img/testimonial_1.jpg" alt=""> </div>
-                          <div class="col-md-10 col-sm-10 col-xs-12">
-                            <div class="caption">
-                              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat..</p>
-                              <blockquote class="adjust2">
-                                <p>Daniel Ray</p>
-                                <small>CEO, GravityPayments</small> </blockquote>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="item">
-                    <div class="row">
-                      <div class="col-xs-12">
-                        <div class="thumbnail adjust1">
-                          <div class="col-md-2 col-sm-2 col-xs-12"> <img class="media-object img-rounded img-responsive img-circle" src="img/testimonial_2.jpg" alt=""> </div>
-                          <div class="col-md-10 col-sm-10 col-xs-12">
-                            <div class="caption">
-                              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat..</p>
-                              <blockquote class="adjust2">
-                                <p>Steven M.</p>
-                                <small>Marketing Administrator, Hoslk llc</small> 
-                              </blockquote>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="item">
-                    <div class="row">
-                      <div class="col-xs-12">
-                        <div class="thumbnail adjust1">
-                          <div class="col-md-2 col-sm-2 col-xs-12"> <img class="media-object img-rounded img-responsive img-circle" src="img/testimonial_3.jpg" alt=""> </div>
-                          <div class="col-md-10 col-sm-10 col-xs-12">
-                            <div class="caption">
-                              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat..</p>
-                              <blockquote class="adjust2">
-                                <p>D. Riccardi</p>
-                                <small>HR Administrator, Tubliv llc</small> 
-                            </blockquote>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                
-                
-                
-                
-                 </div>
-            </div>
-
-    </section>
-   !-- End Testimonial section -->
-   
-   <!-- Start Contact section --
-   <section class="col-md-9 col-sm-12 col-xs-12 col-md-offset-3 rzm_contact" id="contact">
-        <h1 class="title">Contact</h1>
-      !-- Start Contact Form --
-<form id="contact-form" method="post" action="contact-form.php" role="form">
-
-                        <div class="messages"></div>
-
-                        <div class="controls">
-
-                            <div class="row">
-                                <div class="col-md-3 col-xs-12 input-group">
-                                    <div class="form-group">
-                                        <input id="form_name" type="text" name="name" class="form-control" placeholder="First Name *" required="required" data-error="Firstname is required.">
-                                        <div class="help-block with-errors"></div>
-                                    </div>
-                                </div>
-                                <div class="col-md-3 col-xs-12 input-group">
-                                    <div class="form-group">
-                                        <input id="form_lastname" type="text" name="surname" class="form-control" placeholder="Last Name *" required="required" data-error="Lastname is required.">
-                                        <div class="help-block with-errors"></div>
-                                    </div>
-                                </div>
-                                  <div class="col-md-3 col-xs-12 input-group">
-                                    <div class="form-group">
-                                        <input id="form_email" type="email" name="email" class="form-control" placeholder="Email *" required="required" data-error="Valid email is required.">
-                                        <div class="help-block with-errors"></div>
-                                    </div>
-                                </div>
-                                <div class="col-md-3 col-xs-12 input-group">
-                                    <div class="form-group">
-                                        <input id="form_phone" type="tel" name="phone" class="form-control" placeholder="Phone">
-                                        <div class="help-block with-errors"></div>
-                                    </div>
-                                </div>
-                            </div>
-                          
-                              
-                          
-                            <div class="row">
-                                <div class="col-md-12 col-xs-12 input-group rzm_msz_box">
-                                    <div class="form-group">
-                                        <textarea id="form_message" name="message" class="form-control" placeholder="Type your email here! If you want to say just “Hi”, that is also okay." rows="6" required="required" data-error="Please,leave us a message."></textarea>
-                                        <div class="help-block with-errors"></div>
-                                    </div>
-                                </div>
-                                <div class="col-md-12">
-                                    <input type="submit" class="btn btn-success btn-send main-btn center-block" value="Send message">
-                                </div>
-                            </div>
-                        </div>
-
-                    </form>   
-!-- End Contact Form --
-   </section>
-   !-- End Contact section --
-  
- </div>
- </div>!-- End Main Container--
- </div> !-- End Outside Main--
- 
-  !-- Start footer section --
-        <section class="col-md-12 col-sm-12 col-xs-12 rzm_footer container-fluid">
-            <div class="container">
-                <h4>Find Me on</h4>
-                <div class="rez_footer_social">
-                
-                       <a href=""><i class="fa fa-facebook" aria-hidden="true"></i></a>
-                        <a href=""><i class="fa fa-twitter" aria-hidden="true"></i></a>
-                        <a href=""><i class="fa fa-google-plus" aria-hidden="true"></i></a>
-                        <a href=""><i class="fa fa-behance" aria-hidden="true"></i></a>
-                        <a href=""><i class="fa fa-dribbble" aria-hidden="true"></i></a>
-                        <a href=""><i class="fa fa-pinterest-p" aria-hidden="true"></i></a>
-                        <a href=""><i class="fa fa-instagram" aria-hidden="true"></i></a>
-                   
-                </div>
-                <p>© All the works in my portfolio is my property, Please do not use them without my permission.</p>
-            </div>
-        </section>
-   !-- End footer section -->
-<!-- JS
-    ================================================== --> 
-
-<script src="javascripts/jquery.tipsy.js"></script> 
-
-<script src="javascripts/jquery.scrollTo-min.js" ></script> 
-<script src="javascripts/jquery.localscroll-min.js" ></script> 
-<script  src="javascripts/jquery.easing.1.3.js"></script> 
-<script src="javascripts/script.js"></script> 
-
-<!--contact form script starts-->
-<script src="contact.js"></script> 
-<script src="javascripts/jquery.validate.js" type="text/javascript"></script>
-
-<script src="image_gallery/js/isotope.min.js"></script>
-<script src="image_gallery/js/jquery.fancybox.pack.js"></script>
-<script src="image_gallery/js/main.js"></script>
-
-
-
-<!-- End Document
-================================================== -->
+  <script src="js/main.js"></script>
 </body>
-
-
 </html>
