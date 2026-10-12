@@ -73,7 +73,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .hero-actions .btn { padding-inline: 1.15rem; font-size: .95rem; }
 .hero-photo { margin: 0; justify-self: end; width: 100%; }
 .hero-photo img {
-  aspect-ratio: 1; object-fit: cover; border-radius: 28px;
+  aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 15%; border-radius: 28px;
   border: 1px solid var(--line); box-shadow: 14px 14px 0 var(--accent-soft), 0 0 0 1px var(--accent-soft);
   filter: saturate(.9);
 }
