@@ -193,7 +193,7 @@
       },
       "status": {
         "displayName": "Status",
-        "purpose": "The 'N roles in service' banner line."
+        "purpose": "The 'N Active Roles' banner line."
       },
       "title-entry": {
         "displayName": "Title Entry",
@@ -225,7 +225,7 @@
       },
       "caption": {
         "displayName": "Caption",
-        "purpose": "Operational state label, timeline legend."
+        "purpose": "Timeline legend."
       },
       "date": {
         "displayName": "Date (Mono)",
@@ -333,8 +333,8 @@
       "name": "Status Banner + Role Row",
       "kind": "custom",
       "refersTo": "status-banner",
-      "description": "Signature: green 'in service' banner opening a bordered panel of current roles with mono KPIs.",
-      "html": "<div class=\"ds-banner\"><p><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9.5\"/><path d=\"M7.5 12.5l3 3 6-6.5\"/></svg>2 roles in service</p><span class=\"ds-when\">Updated Dec 2026</span></div><div class=\"ds-comps\"><article class=\"ds-comp\" style=\"--c:#5aa2f5\"><h3><span class=\"ds-track\"></span>Systems Engineer <span class=\"ds-org\">Rocket</span></h3><span class=\"ds-state\">Operational</span><p class=\"ds-kpis\"><span><b>2,000+</b>users</span><span><b>7</b>companies</span><span><b class=\"ds-word\">Windows RDS</b></span></p></article></div>",
+      "description": "Signature: green 'Active Roles' banner opening a bordered panel of current roles with mono KPIs.",
+      "html": "<div class=\"ds-banner\"><p><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9.5\"/><path d=\"M7.5 12.5l3 3 6-6.5\"/></svg>2 Active Roles</p><span class=\"ds-when\">Updated Dec 2026</span></div><div class=\"ds-comps\"><article class=\"ds-comp\" style=\"--c:#5aa2f5\"><h3><span class=\"ds-track\"></span>Systems Engineer <span class=\"ds-org\">Rocket</span></h3><p class=\"ds-kpis\"><span><b>2,000+</b>users</span><span><b>7</b>companies</span><span><b class=\"ds-word\">Windows RDS</b></span></p></article></div>",
       "css": ".ds-banner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.25rem; border-radius: 12px 12px 0 0; background: rgba(63,185,107,.14); border: 1px solid rgba(63,185,107,.4); font-family: Figtree, 'Segoe UI', system-ui, sans-serif; color: #e8eaed; } .ds-banner p { display: flex; align-items: center; gap: .7rem; margin: 0; font-weight: 700; font-size: 1.1rem; } .ds-banner svg { width: 1.4rem; height: 1.4rem; color: #3fb96b; } .ds-when { font: .8rem 'JetBrains Mono', monospace; color: #9ba3ad; } .ds-comps { border: 1px solid #272c33; border-top: 0; border-radius: 0 0 12px 12px; background: #15181c; font-family: Figtree, 'Segoe UI', system-ui, sans-serif; color: #e8eaed; } .ds-comp { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .3rem 1.5rem; padding: 1.25rem; } .ds-comp h3 { margin: 0; font-size: 1.15rem; font-weight: 700; letter-spacing: -.01em; line-height: 1.35; } .ds-track { display: inline-block; width: .6rem; height: .6rem; border-radius: 2px; background: var(--c); margin-right: .6rem; vertical-align: .12em; } .ds-org { color: #9ba3ad; font-weight: 500; } .ds-org::before { content: ' \\00b7  '; } .ds-state { align-self: start; display: inline-flex; align-items: center; gap: .45rem; font-size: .85rem; font-weight: 600; color: #3fb96b; } .ds-state::before { content: ''; width: .5rem; height: .5rem; border-radius: 50%; background: #3fb96b; } .ds-kpis { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; margin: .55rem 0 0; font-size: .9rem; color: #9ba3ad; } .ds-kpis b { color: #e8eaed; font-family: 'JetBrains Mono', monospace; font-weight: 600; margin-right: .35rem; } .ds-kpis b.ds-word { font-family: Figtree, 'Segoe UI', system-ui, sans-serif; }"
     },
     {
@@ -355,7 +355,7 @@
   ],
   "narrative": {
     "northStar": "The Service Status Page",
-    "overview": "The site reads like the operations status page an IT team trusts. Current roles are services, marked \"Operational\" in green with live figures beside them; thirteen years of work collapse into one career timeline read at a glance; earlier roles, projects and publications are changelog rows. The register is calm, dark and exact: a graphite ground, panels lifted one step, hairline borders, and almost no decoration that is not also data.\n\nDensity is moderate and list-shaped. Content lives in bordered panels divided into rows, never in floating cards or equal-card grids. Color carries meaning only: green means \"current / in service\", and three track colors tag which line of work a row belongs to. Typography is one confident sans for everything people read, with a monospace reserved for figures, dates and data so numbers line up and look measured.\n\nThe system rejects the dark-dev-portfolio hero with a stat row and a grid of equal cards, and it rejects handwriting or novelty faces.",
+    "overview": "The site reads like the operations status page an IT team trusts. Current roles sit under a green \"Active Roles\" banner with live figures beside them; thirteen years of work collapse into one career timeline read at a glance; earlier roles, projects and publications are changelog rows. The register is calm, dark and exact: a graphite ground, panels lifted one step, hairline borders, and almost no decoration that is not also data.\n\nDensity is moderate and list-shaped. Content lives in bordered panels divided into rows, never in floating cards or equal-card grids. Color carries meaning only: green means \"current / in service\", and three track colors tag which line of work a row belongs to. Typography is one confident sans for everything people read, with a monospace reserved for figures, dates and data so numbers line up and look measured.\n\nThe system rejects the dark-dev-portfolio hero with a stat row and a grid of equal cards, and it rejects handwriting or novelty faces.",
     "keyCharacteristics": [
       "Graphite ground with one-step tonal panels and 1px hairlines.",
       "Green is a status, not a brand color.",

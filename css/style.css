@@ -75,14 +75,12 @@ img { display: block; max-width: 100%; height: auto; }
 .banner svg { width: 1.4rem; height: 1.4rem; color: var(--ok); }
 .banner .when { font-size: .8rem; color: var(--muted); }
 .comps { border: 1px solid var(--line); border-top: 0; border-radius: 0 0 var(--radius) var(--radius); background: var(--surface); }
-.comp { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .3rem 1.5rem; padding: 1.25rem; border-top: 1px solid var(--line); }
+.comp { display: grid; grid-template-columns: minmax(0, 1fr); gap: .3rem 1.5rem; padding: 1.25rem; border-top: 1px solid var(--line); }
 .comp:first-child { border-top: 0; }
 .comp h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: -.01em; line-height: 1.35; }
 .comp .track { display: inline-block; width: .6rem; height: .6rem; border-radius: 2px; background: var(--c); margin-right: .6rem; vertical-align: .12em; }
 .comp .org { color: var(--muted); font-weight: 500; }
 .comp .org::before { content: " · "; }
-.comp .state { align-self: start; display: inline-flex; align-items: center; gap: .45rem; font-size: .85rem; font-weight: 600; color: var(--ok); white-space: nowrap; }
-.comp .state::before { content: ""; width: .5rem; height: .5rem; border-radius: 50%; background: var(--ok); }
 .comp .desc { color: var(--muted); max-width: 62ch; font-size: .95rem; }
 .comp .kpis { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; margin-top: .55rem; font-size: .9rem; color: var(--muted); }
 .comp .kpis b { color: var(--text); font-family: var(--mono); font-weight: 600; margin-right: .35rem; }

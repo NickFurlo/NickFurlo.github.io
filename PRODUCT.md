@@ -22,7 +22,7 @@ Nick Furlo's personal site. Success is a visitor emailing Nick about a job (hiri
 
 ## Positioning
 
-One person who runs enterprise Windows infrastructure for 2,000+ users, directs a ~25-volunteer TNR program in Detroit (200+ cats trapped), built the software that program runs on, and holds a CSCW 2021 Best Paper. The overlap — systems thinking applied to messy real-world logistics, with people-first research behind it — is the thing no generic portfolio can claim.
+One person who runs enterprise Windows infrastructure for 2,000+ users, directs a ~25-volunteer TNR program in Detroit (280+ cats trapped), built the software that program runs on, and holds a CSCW 2021 Best Paper. The overlap — systems thinking applied to messy real-world logistics, with people-first research behind it — is the thing no generic portfolio can claim.
 
 ## Operating Context
 

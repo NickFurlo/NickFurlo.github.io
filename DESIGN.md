@@ -188,7 +188,7 @@ components:
 
 **Creative North Star: "The Service Status Page"**
 
-The site reads like the operations status page an IT team trusts. Current roles are services, marked "Operational" in green with live figures beside them; thirteen years of work collapse into one career timeline read at a glance; earlier roles, projects and publications are changelog rows. The register is calm, dark and exact: a graphite ground, panels lifted one step, hairline borders, and almost no decoration that is not also data.
+The site reads like the operations status page an IT team trusts. Current roles sit under a green "Active Roles" banner with live figures beside them; thirteen years of work collapse into one career timeline read at a glance; earlier roles, projects and publications are changelog rows. The register is calm, dark and exact: a graphite ground, panels lifted one step, hairline borders, and almost no decoration that is not also data.
 
 Density is moderate and list-shaped. Content lives in bordered panels divided into rows, never in floating cards or equal-card grids. Color carries meaning only: green means "current / in service", and three track colors tag which line of work a row belongs to. Typography is one confident sans for everything people read, with a monospace reserved for figures, dates and data so numbers line up and look measured.
 
@@ -207,7 +207,7 @@ The system rejects the dark-dev-portfolio hero with a stat row and a grid of equ
 A near-black graphite neutral scale carrying one status green and three categorical track hues.
 
 ### Primary
-- **Operational Green** (operational-green): Means only "operational / current". Used on the "in service" banner, the Operational state dot and label, focus rings, link-underline hover, text selection, the skip link, and the contact panel tint. Its soft tint (14% alpha) fills the banner and contact panel; its line tint (40% alpha) borders them. Text set on a solid green fill (selection, skip link) uses the darkest step of its ramp (#06140b).
+- **Operational Green** (operational-green): Means only "operational / current". Used on the "Active Roles" banner, focus rings, link-underline hover, text selection, the skip link, and the contact panel tint. Its soft tint (14% alpha) fills the banner and contact panel; its line tint (40% alpha) borders them. Text set on a solid green fill (selection, skip link) uses the darkest step of its ramp (#06140b).
 
 ### Secondary (track colors)
 - **Infra Blue** (infra-blue): IT Systems Engineering roles and projects.
@@ -248,7 +248,7 @@ The shipped ramp is fine-grained below 1rem: small text steps in 0.01-0.03rem in
 - **Headline** (800, clamp(1.45rem, 2.4vw, 1.8rem), -0.02em): Section headings.
 - **Lead** (400, clamp(1.1rem, 1.9vw, 1.3rem), 1.5): Intro sub, max 46ch.
 - **Title** (700, 1.15rem, 1.35, -0.01em): Current-role titles; the About lead paragraph at 400 and 1.5.
-- **Status** (700, 1.1rem): The "N roles in service" banner line.
+- **Status** (700, 1.1rem): The "N Active Roles" banner line.
 - **Title Entry** (700, 1.08rem, 1.35): Changelog entry and project titles.
 - **Body** (400, 1rem, 1.6): Copy; descriptions capped at 62-70ch.
 - **Body Small** (0.95rem): Role descriptions, responsibility lists, button labels (700), capability and About sub-headings (700).
@@ -256,7 +256,7 @@ The shipped ramp is fine-grained below 1rem: small text steps in 0.01-0.03rem in
 - **Label** (0.92rem): Section side-notes, project role lines (muted, under the title), link rows (600).
 - **Meta** (0.9rem): KPI rows, disclosure summaries (600), timeline labels (1.32), education detail.
 - **Meta Small** (0.88rem): Small header button, footer, phone nav links.
-- **Caption** (600, 0.85rem): Operational state label, timeline legend.
+- **Caption** (600, 0.85rem): Timeline legend.
 - **Date** (JetBrains Mono, 0.82rem, tabular): Changelog date column; timeline labels on narrow screens.
 - **Small** (0.8rem): Portrait caption, banner "Updated" stamp, timeline org/date line.
 - **Flag** (600, 0.78rem, 1.3): The track-colored note under a project date ("Featured · in production"), in Figtree inside the mono date column.
@@ -316,7 +316,7 @@ Gently rounded, consistent corners, scaled to the size of the thing: 2px on trac
 - A green skip link (6px radius, dark green text) appears top-left on focus.
 
 ### Status Banner + Role Rows (signature)
-A green-tinted banner (14% tint, 40% border) with a check-circle icon and "N roles in service", a muted "Updated" stamp on the right. It opens a panel of role rows: an inline track square, the title, then the org in muted 500 after a middle-dot separator (the dot drops and the org moves to its own line below 36rem); an "Operational" label with a green dot on the right; a muted description; a KPI row (white mono figure + muted unit, word-valued KPIs in Figtree, an optional external link in 600 white); and an "All responsibilities" disclosure whose chevron rotates 90 degrees when open. Bullets everywhere are short 1.5px muted dashes.
+A green-tinted banner (14% tint, 40% border) with a check-circle icon and "N Active Roles", a muted "Updated" stamp on the right. It opens a panel of role rows: an inline track square, the title, then the org in muted 500 after a middle-dot separator (the dot drops and the org moves to its own line below 36rem); an "Operational" label with a green dot on the right; a muted description; a KPI row (white mono figure + muted unit, word-valued KPIs in Figtree, an optional external link in 600 white); and an "All responsibilities" disclosure whose chevron rotates 90 degrees when open. Bullets everywhere are short 1.5px muted dashes.
 
 ### Career Timeline (signature)
 A panel with a legend (track swatches plus a white "still running" tick), then one row per role on a shared 12-year axis: label and muted org/date line on the left, a track with faint yearly hairline gridlines on the right, and a bar positioned by months in its track color. Current roles end in a 3px white tick. Bars grow in from the left once, staggered 60ms, over 0.9s with cubic-bezier(.16, 1, .3, 1) when the chart enters view; static under reduced motion. A mono year axis runs underneath; on small screens only every third year shows and the org line hides.
