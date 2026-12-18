@@ -3,258 +3,204 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nick Furlo | Developer, Infrastructure Engineer, Researcher</title>
-  <meta name="description" content="Nick Furlo is a systems engineer, developer, published HCI researcher, and Trap-Neuter-Return program director. CSCW 2021 Best Paper and Impact Recognition award winner, with an M.S. in Computer Science from Oakland University.">
+  <title>Nick Furlo | Systems Engineer &amp; TNR Program Director</title>
+  <meta name="description" content="Nick Furlo is a Systems Engineer at Rocket and the Trap-Neuter-Return Program Director at Detroit Alley Cats, with 13+ years in network engineering and system administration, an M.S. in Computer Science (HCI), and a CSCW 2021 Best Paper Award.">
   <meta name="author" content="Nick Furlo">
   <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#0c0e0b">
+  <meta name="theme-color" content="#0e1013">
   <meta property="og:title" content="Nick Furlo">
-  <meta property="og:description" content="Developer, infrastructure engineer, published academic author, and animal welfare specialist.">
+  <meta property="og:description" content="Systems Engineer at Rocket and TNR Program Director at Detroit Alley Cats.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nickfurlo.com/">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="img/favicon.png">
+  <link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header" id="top">
-    <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="Nick Furlo, back to top">Nick Furlo</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="nav-toggle-label">Menu</span>
-        <span class="nav-toggle-bars" aria-hidden="true"></span>
-      </button>
-      <nav id="site-nav" class="site-nav" aria-label="Primary">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#main"><img src="img/profile-500.jpg" width="500" height="578" alt=""><span>Nick Furlo</span></a>
+      <nav aria-label="Primary">
         <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
+          <li><a href="#timeline">Timeline</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#research">Research</a></li>
-          <li><a href="#contact" class="nav-cta">Contact</a></li>
+          <li><a href="#skills">Skills</a></li>
         </ul>
+        <a class="btn sm" href="mailto:nickbfurlo@gmail.com">Email Nick</a>
       </nav>
     </div>
   </header>
 
-  <main id="main">
-    <!-- Hero -->
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-text">
-        <p class="eyebrow">Developer · Infrastructure Engineer · Researcher · Animal Welfare</p>
-        <h1 id="hero-title">Hi, I'm Nick Furlo<span class="dot">.</span></h1>
-        <p class="lede">I build, maintain, and study the ways people use computer systems and infrastructure. Systems engineer by day, published HCI researcher by training, winner of a CSCW Best Paper award, and animal welfare specialist.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#contact">Get in touch</a>
-          <a class="btn btn-ghost" href="#research">Publications</a>
-          <a class="btn btn-ghost" href="https://www.linkedin.com/in/nickfurlo/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="btn btn-ghost" href="https://www.researchgate.net/profile/Nick-Furlo?ev=hdr_xprf" target="_blank" rel="noopener noreferrer">ResearchGate</a>
-          <a class="btn btn-ghost" href="https://dl.acm.org/profile/99659475209" target="_blank" rel="noopener noreferrer">ACM Digital Library</a>
+  <main id="main" class="wrap">
+    <!-- Intro -->
+    <section class="intro" aria-labelledby="name">
+      <div>
+        <h1 id="name">Nick Furlo</h1>
+        <p class="sub">I build, maintain, and study the ways people use computer systems and infrastructure. I am a published HCI researcher and the winner of a CSCW Best Paper award. <b>IT Systems Engineer</b> by day, <b>Animal Welfare Specialist</b> by night.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:nickbfurlo@gmail.com">Email Nick <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a>
+          <a class="btn ghost" href="resume/Nick%20Furlo%20Resume.pdf">Résumé PDF</a>
         </div>
       </div>
-      <figure class="hero-photo">
-        <img src="img/profile-1000.jpg" srcset="img/profile-500.jpg 500w, img/profile-1000.jpg 1000w" sizes="(max-width: 56rem) 50vw, 320px" width="1000" height="1156" alt="Nick rescuing a kitten from a tree">
+      <figure>
+        <img data-impeccable-ignore="hard-offset-shadow" src="img/profile-1000.jpg" srcset="img/profile-500.jpg 500w, img/profile-1000.jpg 1000w" sizes="(max-width: 52rem) 13rem, 16rem" width="1000" height="1156" alt="Nick rescuing a kitten from a tree">
+        <figcaption>Field work, Detroit</figcaption>
       </figure>
     </section>
 
-    <!-- Highlights -->
-    <section class="wrap highlights" aria-label="Highlights">
-      <ul class="stats">
-        <li><strong>13+</strong><span>years in network engineering &amp; system administration</span></li>
-        <li><strong>7</strong><span>publications</span></li>
-        <li><strong>2</strong><span>awards for publications</span></li>
-        <li><strong>$20k+</strong><span>raised for charity</span></li>
-      </ul>
-    </section>
-
-    <!-- About -->
-    <section id="about" class="section wrap" aria-labelledby="about-title">
-      <p class="section-num" aria-hidden="true">01</p>
-      <div class="section-body">
-        <h2 id="about-title">About</h2>
-        <div class="prose">
-          <p>I recently earned my Master of Science in Computer Science from Oakland University. Across my graduate and undergraduate years I worked in the Human-Computer Interaction lab and led a research team of four. My thesis focused on designing online dating with a focus on user safety and AI-mediated communication.</p>
-          <p>I have spent over thirteen years in network engineering and system administration and 10 years of software engineering. I also have seven years of sales and customer service experience.</p>
-          <p>Today I'm a Systems Engineer at Rocket, and the Trap-Neuter-Return Program Director at Detroit Alley Cats, a volunteer-run animal welfare nonprofit. If you'd like to work together on infrastructure, software, user research, or animal welfare, <a href="mailto:nickbfurlo@gmail.com">send me an email</a>.</p>
-        </div>
+    <!-- Current roles -->
+    <section aria-labelledby="status-h">
+      <h2 class="visually-hidden" id="status-h">Current roles</h2>
+      <div class="banner">
+        <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>2 roles in service</p>
+        <span class="when num">Updated Dec 2026</span>
+      </div>
+      <div class="comps">
+        <article class="comp" style="--c: var(--infra)">
+          <h3><span class="track" aria-hidden="true"></span>Systems Engineer <span class="org">Rocket</span></h3>
+          <span class="state">Operational</span>
+          <p class="desc">Manage Windows Remote Desktop Services environments used by over 2,000 team members across seven companies.</p>
+          <p class="kpis"><span><b>2,000+</b>users</span><span><b>7</b>companies</span><span><b class="word">Windows RDS</b></span><span class="num">since Jan 2024</span></p>
+          <details>
+            <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>All responsibilities</summary>
+            <ul>
+              <li>Manage Windows Remote Desktop Services environments used by over 2,000 team members across seven companies.</li>
+              <li>Deploy software with Microsoft Endpoint Configuration Manager and automate administration with PowerShell and PowerShell Universal.</li>
+              <li>Build monitoring, alerting, and host-health dashboards with Dynatrace and PagerDuty.</li>
+              <li>Created a PowerShell module for internal use to automate and simplify administration of complex Windows RDS infrastructure.</li>
+              <li>Final escalation point for Windows device issues, performing root cause analysis.</li>
+            </ul>
+          </details>
+        </article>
+        <article class="comp" style="--c: var(--rescue)">
+          <h3><span class="track" aria-hidden="true"></span>Trap-Neuter-Return Program Director <span class="org">Detroit Alley Cats</span></h3>
+          <span class="state">Operational</span>
+          <p class="desc">Lead a volunteer team of about 25 and manage all logistics of the Trap-Neuter-Return program.</p>
+          <p class="kpis"><span><b>200+</b>cats trapped</span><span><b>~25</b>volunteers</span><span><b>1</b>web app built</span><span class="num">since Mar 2026</span><a class="ext" href="https://detroitalleycatstnr.org/">detroitalleycatstnr.org</a></p>
+          <details>
+            <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>All responsibilities</summary>
+            <ul>
+              <li>Lead a volunteer team of about 25 and manage all logistics of the Trap-Neuter-Return program.</li>
+              <li>Meet with colony caretakers, schedule clinic appointments, and coordinate trapping.</li>
+              <li>Oversee care for cats before and after surgery, and their release after recovery.</li>
+              <li>Keep complete records on every colony and cat.</li>
+              <li>Designed, implemented, and maintain a dedicated web app for tracking program data.</li>
+              <li>Facilitated the trapping of over 200 stray cats in Detroit for Trap-Neuter-Return.</li>
+              <li>Conducted fundraising events including comedy shows, online video game streaming, in-person canvassing at events, and running merchandise and information booths at street fairs.</li>
+            </ul>
+          </details>
+        </article>
       </div>
     </section>
 
-    <!-- Skills -->
-    <section id="skills" class="section wrap" aria-labelledby="skills-title">
-      <p class="section-num" aria-hidden="true">02</p>
-      <div class="section-body">
-        <h2 id="skills-title">Skills</h2>
-        <div class="skill-grid">
-          <article class="skill-card">
-            <h3>Infrastructure &amp; Systems</h3>
-            <ul class="tags">
-              <li>Windows Server</li><li>Active Directory</li><li>Group Policy</li><li>DNS / DHCP</li><li>RADIUS &amp; VPN</li><li>Firewalls &amp; switching</li><li>Wi-Fi (Ubiquiti)</li><li>Technical documentation</li>
-            </ul>
-          </article>
-          <article class="skill-card">
-            <h3>Software Development</h3>
-            <ul class="tags">
-              <li>Python</li><li>Flask</li><li>Selenium</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Android</li><li>AWS EC2</li><li>Node-RED</li>
-            </ul>
-          </article>
-          <article class="skill-card">
-            <h3>Research &amp; Design</h3>
-            <ul class="tags">
-              <li>Qualitative research</li><li>Participatory design</li><li>Grounded theory</li><li>Surveys (Qualtrics)</li><li>Figma &amp; Adobe XD</li><li>Usability testing</li><li>Requirements engineering</li><li>UML &amp; data modeling</li>
-            </ul>
-          </article>
-          <article class="skill-card">
-            <h3>Practice</h3>
-            <ul class="tags">
-              <li>Agile Scrum</li><li>Volunteer program management</li><li>Animal welfare (TNR)</li><li>Technical &amp; academic writing</li><li>Team leadership</li><li>Staff training</li><li>Jira</li><li>Live-stream production</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience -->
-    <section id="experience" class="section wrap" aria-labelledby="experience-title">
-      <p class="section-num" aria-hidden="true">03</p>
-      <div class="section-body">
-        <h2 id="experience-title">Experience</h2>
-        <ol class="timeline">
-          <li class="entry current">
-            <p class="entry-date">Mar 2026 – Present</p>
-            <div>
-              <h3>Trap-Neuter-Return Program Director</h3>
-              <p class="entry-org">Detroit Alley Cats · Volunteer leadership role</p>
-              <ul class="entry-points">
-                <li>Lead a volunteer team of about 25 and manage all logistics of the Trap-Neuter-Return program.</li>
-                <li>Meet with colony caretakers, schedule clinic appointments, and coordinate trapping.</li>
-                <li>Oversee care for cats before and after surgery, and their release after recovery.</li>
-                <li>Keep complete records on every colony and cat.</li>
-                <li>Designed, implemented, and maintain a dedicated web app for tracking program data.</li>
-                <li>Facilitated the trapping of over 200 stray cats in Detroit for Trap-Neuter-Return.</li>
-                <li>Conducted fundraising events including comedy shows, online video game streaming, in-person canvassing at events, and running merchandise and information booths at street fairs.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="entry current">
-            <p class="entry-date">Jan 2024 – Present</p>
-            <div>
-              <h3>Systems Engineer</h3>
-              <p class="entry-org">Rocket</p>
-              <ul class="entry-points">
-                <li>Manage Windows Remote Desktop Services environments used by over 2,000 team members across seven companies.</li>
-                <li>Deploy software with Microsoft Endpoint Configuration Manager and automate administration with PowerShell and PowerShell Universal.</li>
-                <li>Build monitoring, alerting, and host-health dashboards with Dynatrace and PagerDuty.</li>
-                <li>Created a PowerShell module for internal use to automate and simplify administration of complex Windows RDS infrastructure.</li>
-                <li>Final escalation point for Windows device issues, performing root cause analysis.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="entry">
-            <p class="entry-date">Nov 2021 – Dec 2023</p>
-            <div>
-              <h3>Senior Support Engineer</h3>
-              <p class="entry-org">Red Level Group</p>
-              <ul class="entry-points">
-                <li>Level 3 help desk engineer and final escalation point for over 250 clients around the globe.</li>
-                <li>Managed firewalls, switches, wireless, VMware, Windows servers (Active Directory, Group Policy, RADIUS, DNS, DHCP, IIS, VPN), Microsoft 365 and Azure, and Avaya phones for 100+ users.</li>
-                <li>Automated tasks with PowerShell, documented processes in IT Glue, and trained new help desk hires.</li>
-                <li>Completed a domain migration of all user hardware for two merging clients with remote users, and made on-site visits for network and workstation maintenance.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="entry">
-            <p class="entry-date">May 2019 – May 2023</p>
-            <div>
-              <h3>Human-Computer Interaction Researcher</h3>
-              <p class="entry-org">Oakland University, School of Engineering and Computer Science</p>
-              <ul class="entry-points">
-                <li>Authored and published peer-reviewed papers at CSCW, CHI, PACM HCI and more, with over 200 citations and over 14,000 downloads on the ACM Digital Library.</li>
-                <li>Awarded the CSCW 2021 Best Paper Award and the CSCW 2021 Impact Recognition Award.</li>
-                <li>Led a research team of three to five people using Agile Scrum.</li>
-                <li>Ran interviews, focus groups, and participatory design sessions with vulnerable populations, and analyzed them with grounded theory.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="entry">
-            <p class="entry-date">Sep 2020 – Present</p>
-            <div>
-              <h3>Volunteer Senior Broadcast Engineer</h3>
-              <p class="entry-org">Powerhouse, Horror-ible Games &amp; Licenseathon Charity Marathons</p>
-              <ul class="entry-points">
-                <li>Lead teams of 5–12 people running live streams of up to 72 hours.</li>
-                <li>Trained staff on OBS, Node-RED dashboards, and moderation tooling, and redesigned the moderation dashboard's user flows.</li>
-                <li>Helped raise over $15,000 for charity across six marathons.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="entry">
-            <p class="entry-date">Mar 2021 – Jul 2021</p>
-            <div>
-              <h3>Network Engineer &amp; UX Design Consultant</h3>
-              <p class="entry-org">Whisker</p>
-              <ul class="entry-points">
-                <li>Managed Active Directory, Group Policy, DNS, DHCP, NAS, RADIUS, and VPN servers.</li>
-                <li>Redesigned the IP addressing scheme and moved DHCP to Windows Server; provisioned RADIUS for VPN and Wi-Fi authentication.</li>
-                <li>Documented the network and servers in Jira, and helped simplify user flows in a mobile app with over 300,000 users.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="entry">
-            <p class="entry-date">Apr 2018 – Dec 2019</p>
-            <div>
-              <h3>Information Technology Intern</h3>
-              <p class="entry-org">Oakland University Career Services</p>
-              <ul class="entry-points">
-                <li>Built a virtual internship environment to replace paper records, then trained non-technical staff to run it.</li>
-                <li>Automated browser tasks with Python and Selenium and built Looker datasets for staff and public dashboards.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="entry">
-            <p class="entry-date">Oct 2017 – Apr 2018</p>
-            <div>
-              <h3>Technology Services Intern</h3>
-              <p class="entry-org">Plante Moran</p>
-            </div>
-          </li>
-          <li class="entry">
-            <p class="entry-date">Sep 2015 – Oct 2017</p>
-            <div>
-              <h3>System Administrator</h3>
-              <p class="entry-org">Oakland University, School of Engineering and Computer Science</p>
-            </div>
-          </li>
+    <!-- Career timeline: Jan 2015 to Dec 2026 = 144 months; left/width are months/144 -->
+    <section class="sec" id="timeline" aria-labelledby="tl-h">
+      <div class="sec-h"><h2 id="tl-h">Career timeline</h2><p class="num">2015 → 2026</p></div>
+      <div class="uptime" id="uptime">
+        <p class="legend"><span style="--c: var(--infra)"><i></i>IT Systems Engineering</span><span style="--c: var(--rescue)"><i></i>Non-Profit Work</span><span style="--c: var(--research)"><i></i>UI/UX Research</span><span><i class="still"></i>Still running</span></p>
+        <ol class="tl">
+          <li class="tl-row"><p class="lab">System Administrator<small>Oakland University · Sep 2015 – Oct 2017</small></p><div class="tl-track"><span class="tl-bar" style="--l:5.56%;--w:18.06%;--c:var(--infra);--i:0"></span></div></li>
+          <li class="tl-row"><p class="lab">Technology Services Intern<small>Plante Moran · Oct 2017 – Apr 2018</small></p><div class="tl-track"><span class="tl-bar" style="--l:22.92%;--w:4.86%;--c:var(--infra);--i:1"></span></div></li>
+          <li class="tl-row"><p class="lab">Information Technology Intern<small>Oakland University Career Services · Apr 2018 – Dec 2019</small></p><div class="tl-track"><span class="tl-bar" style="--l:27.08%;--w:14.58%;--c:var(--infra);--i:2"></span></div></li>
+          <li class="tl-row"><p class="lab">Human-Computer Interaction Researcher<small>Oakland University · May 2019 – May 2023</small></p><div class="tl-track"><span class="tl-bar" style="--l:36.11%;--w:34.03%;--c:var(--research);--i:3"></span></div></li>
+          <li class="tl-row"><p class="lab">Volunteer Senior Broadcast Engineer<small>Charity marathons · Sep 2020 – Sep 2024</small></p><div class="tl-track"><span class="tl-bar" style="--l:47.22%;--w:34.03%;--c:var(--rescue);--i:4"></span></div></li>
+          <li class="tl-row"><p class="lab">Network Engineer &amp; UX Design Consultant<small>Whisker · Mar 2021 – Jul 2021</small></p><div class="tl-track"><span class="tl-bar" style="--l:51.39%;--w:3.47%;--c:var(--infra);--i:5"></span></div></li>
+          <li class="tl-row"><p class="lab">Senior Support Engineer<small>Red Level Group · Nov 2021 – Dec 2023</small></p><div class="tl-track"><span class="tl-bar" style="--l:56.94%;--w:18.06%;--c:var(--infra);--i:6"></span></div></li>
+          <li class="tl-row"><p class="lab">Systems Engineer<small>Rocket · Jan 2024 – Present</small></p><div class="tl-track"><span class="tl-bar open" style="--l:75%;--w:25%;--c:var(--infra);--i:7"></span></div></li>
+          <li class="tl-row"><p class="lab">Trap-Neuter-Return Program Director<small>Detroit Alley Cats · Mar 2026 – Present</small></p><div class="tl-track"><span class="tl-bar open" style="--l:93.06%;--w:6.94%;--c:var(--rescue);--i:8"></span></div></li>
         </ol>
-
-        <h3 class="subhead">Education</h3>
-        <ul class="edu">
-          <li>
-            <p class="entry-date">Completed 2023</p>
-            <div><h4>M.S. Computer Science, Human-Computer Interaction</h4><p class="entry-org">Oakland University, Rochester, MI</p></div>
-          </li>
-          <li>
-            <p class="entry-date">Dec 2019</p>
-            <div><h4>B.S. Computer Science, HCI &amp; System Administration</h4><p class="entry-org">Oakland University, Rochester, MI</p></div>
-          </li>
-        </ul>
+        <div class="tl-axis" aria-hidden="true"><span></span><ol class="num"><li>'15</li><li>'16</li><li>'17</li><li>'18</li><li>'19</li><li>'20</li><li>'21</li><li>'22</li><li>'23</li><li>'24</li><li>'25</li><li>'26</li></ol></div>
       </div>
+    </section>
+
+    <!-- Earlier roles -->
+    <section class="sec" id="experience" aria-labelledby="exp-h">
+      <div class="sec-h"><h2 id="exp-h">Experience</h2><p>Earlier roles, most recent first</p></div>
+      <ol class="log">
+        <li class="entry">
+          <p class="d num">Sep 2020 – Sep 2024</p>
+          <div>
+            <h3>Volunteer Senior Broadcast Engineer <span class="org">· Powerhouse, Horror-ible Games &amp; Licenseathon Charity Marathons</span></h3>
+            <ul class="pts">
+              <li>Led teams of 5–12 people running live streams of up to 72 hours.</li>
+              <li>Trained staff on OBS, Node-RED dashboards, and moderation tooling, and redesigned the moderation dashboard's user flows.</li>
+              <li>Helped raise over $15,000 for charity across six marathons.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="d num">Nov 2021 – Dec 2023</p>
+          <div>
+            <h3>Senior Support Engineer <span class="org">· Red Level Group</span></h3>
+            <ul class="pts">
+              <li>Level 3 help desk engineer and final escalation point for over 250 clients around the globe.</li>
+              <li>Managed firewalls, switches, wireless, VMware, Windows servers (Active Directory, Group Policy, RADIUS, DNS, DHCP, IIS, VPN), Microsoft 365 and Azure, and Avaya phones for 100+ users.</li>
+              <li>Automated tasks with PowerShell, documented processes in IT Glue, and trained new help desk hires.</li>
+              <li>Completed a domain migration of all user hardware for two merging clients with remote users, and made on-site visits for network and workstation maintenance.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="d num">May 2019 – May 2023</p>
+          <div>
+            <h3>Human-Computer Interaction Researcher <span class="org">· Oakland University, School of Engineering and Computer Science</span></h3>
+            <ul class="pts">
+              <li>Authored and published peer-reviewed papers at CSCW, CHI, PACM HCI and more, with over 200 citations and over 14,000 downloads on the ACM Digital Library.</li>
+              <li>Awarded the CSCW 2021 Best Paper Award and the CSCW 2021 Impact Recognition Award.</li>
+              <li>Led a research team of three to five people using Agile Scrum.</li>
+              <li>Ran interviews, focus groups, and participatory design sessions with vulnerable populations, and analyzed them with grounded theory.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="d num">Mar 2021 – Jul 2021</p>
+          <div>
+            <h3>Network Engineer &amp; UX Design Consultant <span class="org">· Whisker</span></h3>
+            <ul class="pts">
+              <li>Managed Active Directory, Group Policy, DNS, DHCP, NAS, RADIUS, and VPN servers.</li>
+              <li>Redesigned the IP addressing scheme and moved DHCP to Windows Server; provisioned RADIUS for VPN and Wi-Fi authentication.</li>
+              <li>Documented the network and servers in Jira, and helped simplify user flows in a mobile app with over 300,000 users.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="d num">Apr 2018 – Dec 2019</p>
+          <div>
+            <h3>Information Technology Intern <span class="org">· Oakland University Career Services</span></h3>
+            <ul class="pts">
+              <li>Built a virtual internship environment to replace paper records, then trained non-technical staff to run it.</li>
+              <li>Automated browser tasks with Python and Selenium and built Looker datasets for staff and public dashboards.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="d num">Oct 2017 – Apr 2018</p>
+          <div><h3>Technology Services Intern <span class="org">· Plante Moran</span></h3></div>
+        </li>
+        <li class="entry">
+          <p class="d num">Sep 2015 – Oct 2017</p>
+          <div><h3>System Administrator <span class="org">· Oakland University, School of Engineering and Computer Science</span></h3></div>
+        </li>
+      </ol>
     </section>
 
     <!-- Projects -->
-    <section id="projects" class="section wrap" aria-labelledby="projects-title">
-      <p class="section-num" aria-hidden="true">04</p>
-      <div class="section-body">
-        <h2 id="projects-title">Projects</h2>
-        <div class="card-grid">
-          <article class="card featured-card">
-            <p class="card-meta"><span class="badge">Featured</span> 2026 · Design, engineering, and maintenance</p>
+    <section class="sec" id="projects" aria-labelledby="work-h">
+      <div class="sec-h"><h2 id="work-h">Projects</h2><p>Designed, built, and shipped</p></div>
+      <ol class="log">
+        <li class="entry" style="--c: var(--rescue)">
+          <p class="d num">2026<span class="feat">Featured<span>In production</span></span></p>
+          <div>
             <h3>Detroit Alley Cats TNR Web App</h3>
-            <p>A mobile-first web app that runs the Detroit Alley Cats Trap-Neuter-Return program. Approved volunteers find and sign up for jobs (trapping, transport, holding care, and returns), and admins use it to run the program. It replaces a shared spreadsheet and a wiki database. I designed it, led the build, and maintain it.</p>
-            <ul class="card-points">
+            <p class="role">Design, engineering, and maintenance</p>
+            <p class="b">A mobile-first web app that runs the Detroit Alley Cats Trap-Neuter-Return program. Approved volunteers find and sign up for jobs (trapping, transport, holding care, and returns), and admins use it to run the program. It replaces a shared spreadsheet and a wiki database. I designed it, led the build, and maintain it.</p>
+            <ul class="pts">
               <li>Job scheduling and sign-ups with list and calendar views, filters, and "train me" requests.</li>
               <li>Emailed calendar invites, reminders, and change notices, plus a personal calendar feed.</li>
               <li>Colony pages with maps, safety context, and a "needs attention" view.</li>
@@ -263,148 +209,181 @@
               <li>An in-app guide library and a first-run tour.</li>
               <li>Built with security and privacy in mind: passwordless sign-in, server-side privacy rules, photo metadata stripping, and a full security audit with fixes. Dark, high-contrast interface.</li>
             </ul>
-            <ul class="tags">
-              <li>TypeScript</li><li>React</li><li>Vite</li><li>Hono</li><li>Cloudflare Workers</li><li>D1</li><li>R2</li><li>Zod</li><li>Vitest</li><li>GitHub Actions</li>
-            </ul>
-            <p class="card-links"><span class="coming-soon">Public GitHub repo coming soon...</span></p>
-          </article>
-          <article class="card">
-            <p class="card-meta">May 2022 · Design, engineering, and project management</p>
+            <ul class="stack"><li>TypeScript</li><li>React</li><li>Vite</li><li>Hono</li><li>Cloudflare Workers</li><li>D1</li><li>R2</li><li>Zod</li><li>Vitest</li><li>GitHub Actions</li></ul>
+            <p class="links"><a href="https://detroitalleycatstnr.org/">detroitalleycatstnr.org</a><span class="pending">Public GitHub repo coming soon</span></p>
+          </div>
+        </li>
+        <li class="entry" style="--c: var(--infra)">
+          <p class="d num">May 2022</p>
+          <div>
             <h3>AVFlight Tools</h3>
-            <p>A tool for managing the critical data behind private airplane hangar leasing: leases, locations, planes, owners, and users.</p>
-            <ul class="card-points">
+            <p class="role">Design, engineering, and project management</p>
+            <p class="b">A tool for managing the critical data behind private airplane hangar leasing: leases, locations, planes, owners, and users.</p>
+            <ul class="pts">
               <li>Wrote user stories, flows, wireframes, and ER diagrams.</li>
               <li>Designed the PostgreSQL schema and built the site with Flask, WTForms, and Flask-SQLAlchemy.</li>
               <li>Hosted on an AWS EC2 instance with IIS and FastCGI.</li>
             </ul>
-            <p class="card-links"><a href="projects/AVFlight_Mockup.pdf">Mockups (PDF)</a></p>
-          </article>
-          <article class="card">
-            <p class="card-meta">Sep 2019 – Dec 2019 · UX and Android development</p>
+            <p class="links"><a href="projects/AVFlight_Mockup.pdf">Mockups (PDF)</a></p>
+          </div>
+        </li>
+        <li class="entry" style="--c: var(--infra)">
+          <p class="d num">Sep 2019 – Dec 2019</p>
+          <div>
             <h3>GrizzPark</h3>
-            <p>An Android app that shows students which parking spots are free in Oakland University's three largest lots, using Raspberry Pis with cameras and a machine learning model trained from scratch.</p>
-            <ul class="card-points">
+            <p class="role">UX and Android development</p>
+            <p class="b">An Android app that shows students which parking spots are free in Oakland University's three largest lots, using Raspberry Pis with cameras and a machine learning model trained from scratch.</p>
+            <ul class="pts">
               <li>Built the app in IntelliJ against a parking database server.</li>
               <li>Designed audio and visual displays of parking availability.</li>
               <li>Shipped with a six-person team using Agile Scrum.</li>
             </ul>
-            <p class="card-links"><a href="https://github.com/NickFurlo/GrizzParkAndroid">GitHub</a></p>
-          </article>
-          <article class="card">
-            <p class="card-meta">Apr 2018 – Dec 2019 · Design, engineering, and project management</p>
+            <p class="links"><a href="https://github.com/NickFurlo/GrizzParkAndroid">GitHub</a></p>
+          </div>
+        </li>
+        <li class="entry" style="--c: var(--infra)">
+          <p class="d num">Apr 2018 – Dec 2019</p>
+          <div>
             <h3>Impact Downloader</h3>
-            <p>A fully automated tool that generates any number of Looker queries, downloads the data, renames the files, and sorts them into folders on a network or local drive.</p>
-            <ul class="card-points">
+            <p class="role">Design, engineering, and project management</p>
+            <p class="b">A fully automated tool that generates any number of Looker queries, downloads the data, renames the files, and sorts them into folders on a network or local drive.</p>
+            <ul class="pts">
               <li>Automated Looker in Handshake with Python and Selenium.</li>
               <li>Wrote the Looker queries for complex datasets.</li>
             </ul>
-            <p class="card-links"><a href="https://github.com/NickFurlo/HandshakeImpactDownloader">GitHub</a><a href="https://github.com/NickFurlo/Autohandshake-Impact-Downloader">Rewrite</a></p>
-          </article>
-          <article class="card">
-            <p class="card-meta">Oct 2022 · Lead designer</p>
+            <p class="links"><a href="https://github.com/NickFurlo/HandshakeImpactDownloader">GitHub</a><a href="https://github.com/NickFurlo/Autohandshake-Impact-Downloader">Rewrite</a></p>
+          </div>
+        </li>
+        <li class="entry" style="--c: var(--research)">
+          <p class="d num">Oct 2022</p>
+          <div>
             <h3>ACME Reporting Scheduler</h3>
-            <p>A tool for scheduling automated emails that contain business reports. I designed the user flows and the wireframes and mockups used in client presentations, all in Adobe XD.</p>
-            <p class="card-links"><a href="projects/ACME_Reporting_Scheduluer.pdf">Mockups (PDF)</a></p>
-          </article>
-          <article class="card">
-            <p class="card-meta">Sep 2022 · Lead designer</p>
+            <p class="role">Lead designer</p>
+            <p class="b">A tool for scheduling automated emails that contain business reports. I designed the user flows and the wireframes and mockups used in client presentations, all in Adobe XD.</p>
+            <p class="links"><a href="projects/ACME_Reporting_Scheduluer.pdf">Mockups (PDF)</a></p>
+          </div>
+        </li>
+        <li class="entry" style="--c: var(--research)">
+          <p class="d num">Sep 2022</p>
+          <div>
             <h3>Azure Security Score Dashboard</h3>
-            <p>A single dashboard for viewing the Azure Security Scores of many MSP/CSP clients. I worked with the development lead on user flows and produced the wireframes and mockups in Adobe XD.</p>
-            <p class="card-links"><a href="projects/Azure_Security_Score_Dashboard.pdf">Mockups (PDF)</a></p>
-          </article>
-        </div>
-        <p class="more"><a href="https://github.com/NickFurlo">More on GitHub <span aria-hidden="true">→</span></a></p>
-      </div>
+            <p class="role">Lead designer</p>
+            <p class="b">A single dashboard for viewing the Azure Security Scores of many MSP/CSP clients. I worked with the development lead on user flows and produced the wireframes and mockups in Adobe XD.</p>
+            <p class="links"><a href="projects/Azure_Security_Score_Dashboard.pdf">Mockups (PDF)</a></p>
+          </div>
+        </li>
+      </ol>
+      <p class="more"><a href="https://github.com/NickFurlo">More on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a></p>
     </section>
 
     <!-- Research -->
-    <section id="research" class="section wrap" aria-labelledby="research-title">
-      <p class="section-num" aria-hidden="true">05</p>
-      <div class="section-body">
-        <h2 id="research-title">Publications &amp; Research</h2>
-        <p class="section-intro">My research looks at how dating apps can help prevent sexual violence by supporting consent, working directly with women and LGBTQ+ stakeholders.</p>
-        <ol class="pubs">
-          <li class="pub">
-            <p class="pub-date">May 2023</p>
-            <div>
-              <h3>Designing Dating Apps for Sexual Violence Prevention and Consent Mediation Through the Promotion of Wanted Experiences</h3>
-              <p class="pub-meta">Master's thesis · Oakland University</p>
-              <p class="card-links"><a href="papers/DESIGNING DATING APPS FOR SEXUAL VIOLENCE PREVENTION AND CONSENT MEDIATION THROUGH THE PROMOTION OF WANTED EXPERIENCES.pdf">PDF</a></p>
-            </div>
-          </li>
-          <li class="pub">
-            <p class="pub-date">Apr 2023</p>
-            <div>
-              <h3>Online Dating as Context to Design Sexual Consent Technology with Women and LGBTQ+ Stakeholders</h3>
-              <p class="pub-meta">Second author, principal investigator · ACM CHI Conference on Human Factors in Computing Systems</p>
-              <p class="card-links"><a href="https://dl.acm.org/doi/10.1145/3544548.3580911">ACM Digital Library</a><a href="papers/Online Dating as Context to Design Sexual Consent Technology with Women and LGBTQ+ Stakeholders.pdf">PDF</a></p>
-            </div>
-          </li>
-          <li class="pub">
-            <p class="pub-date">Apr 2022</p>
-            <div>
-              <h3>Human-AI Interaction for User Safety in Social Matching Apps: Involving Marginalized Users in Design</h3>
-              <p class="pub-meta">Second author · Artificially Intelligent Technology for the Margins workshop, ACM CHI 2021</p>
-              <p class="card-links"><a href="https://arxiv.org/abs/2204.00691">arXiv</a><a href="papers/Human-AI Interaction for User Safety in Social Matching Apps - Involving Marginalized Users in Design.pdf">PDF</a></p>
-            </div>
-          </li>
-          <li class="pub">
-            <p class="pub-date">Oct 2021</p>
-            <div>
-              <h3>Rethinking Dating Apps as Sexual Consent Apps: A New Use Case for AI-Mediated Communication</h3>
-              <p class="pub-meta">First author, principal investigator · Companion Publication of CSCW 2021</p>
-              <p class="card-links"><a href="https://dl.acm.org/doi/10.1145/3462204.3481770">ACM Digital Library</a><a href="papers/Rethinking Dating Apps as Sexual Consent Apps - A New Use Case for AI-Mediated Communication.pdf">PDF</a></p>
-            </div>
-          </li>
-          <li class="pub featured">
-            <p class="pub-date">Apr 2021</p>
-            <div>
-              <h3>Computer-Mediated Consent to Sex: The Context of Tinder</h3>
-              <p class="pub-meta">Second author · Proceedings of the ACM on Human-Computer Interaction (CSCW)</p>
-              <ul class="awards">
-                <li><span aria-hidden="true">🏆</span> <a href="https://programs.sigchi.org/cscw/2021/program/content/64017">CSCW 2021 Best Paper Award</a></li>
-                <li><span aria-hidden="true">🏆</span> <a href="https://programs.sigchi.org/cscw/2021/program/content/64017">CSCW 2021 Impact Recognition Award</a></li>
-              </ul>
-              <p class="card-links"><a href="https://dl.acm.org/doi/10.1145/3449288">ACM Digital Library</a><a href="papers/Computer-Mediated Consent to Sex - The Context of Tinder.pdf">PDF</a><a href="https://www.youtube.com/watch?v=1UAr6ApdZAc">Conference talk</a></p>
-            </div>
-          </li>
-          <li class="pub">
-            <p class="pub-date">Oct 2020</p>
-            <div>
-              <h3>Supporting Women in Online Dating with a Messaging Interface that Improves their Face-to-Face Meeting Decisions</h3>
-              <p class="pub-meta">Co-author · Conference on Computer-Supported Cooperative Work and Social Computing</p>
-              <p class="card-links"><a href="https://dl.acm.org/doi/10.1145/3415208">ACM Digital Library</a><a href="papers/Supporting Women in Online Dating with a Messaging Interface that Improves their Face-to-Face Meeting Decisions.pdf">PDF</a></p>
-            </div>
-          </li>
-          <li class="pub">
-            <p class="pub-date">Oct 2019</p>
-            <div>
-              <h3>Towards a Taxonomy of Social VR Application Design</h3>
-              <p class="pub-meta">Co-author · Annual Symposium on Computer-Human Interaction in Play (CHI PLAY)</p>
-              <p class="card-links"><a href="https://dl.acm.org/doi/10.1145/3341215.3356271">ACM Digital Library</a><a href="papers/Towards a Taxonomy of Social VR Application Design.pdf">PDF</a></p>
-            </div>
-          </li>
-        </ol>
+    <section class="sec" id="research" aria-labelledby="res-h">
+      <div class="sec-h"><h2 id="res-h">Publications</h2><p class="num">7 papers · 200+ citations · 14,000+ downloads</p></div>
+      <p class="sec-intro">My research looks at how dating apps can help prevent sexual violence by supporting consent, working directly with women and LGBTQ+ stakeholders.</p>
+      <ol class="log">
+        <li class="entry">
+          <p class="d num">May 2023</p>
+          <div>
+            <h3>Designing Dating Apps for Sexual Violence Prevention and Consent Mediation Through the Promotion of Wanted Experiences</h3>
+            <p class="b">Master's thesis · Oakland University</p>
+            <p class="links"><a href="papers/DESIGNING%20DATING%20APPS%20FOR%20SEXUAL%20VIOLENCE%20PREVENTION%20AND%20CONSENT%20MEDIATION%20THROUGH%20THE%20PROMOTION%20OF%20WANTED%20EXPERIENCES.pdf">PDF</a></p>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="d num">Apr 2023</p>
+          <div>
+            <h3>Online Dating as Context to Design Sexual Consent Technology with Women and LGBTQ+ Stakeholders</h3>
+            <p class="b">Second author, principal investigator · ACM CHI Conference on Human Factors in Computing Systems</p>
+            <p class="links"><a href="https://dl.acm.org/doi/10.1145/3544548.3580911">ACM Digital Library</a><a href="papers/Online%20Dating%20as%20Context%20to%20Design%20Sexual%20Consent%20Technology%20with%20Women%20and%20LGBTQ+%20Stakeholders.pdf">PDF</a></p>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="d num">Apr 2022</p>
+          <div>
+            <h3>Human-AI Interaction for User Safety in Social Matching Apps: Involving Marginalized Users in Design</h3>
+            <p class="b">Second author · Artificially Intelligent Technology for the Margins workshop, ACM CHI 2021</p>
+            <p class="links"><a href="https://arxiv.org/abs/2204.00691">arXiv</a><a href="papers/Human-AI%20Interaction%20for%20User%20Safety%20in%20Social%20Matching%20Apps%20-%20Involving%20Marginalized%20Users%20in%20Design.pdf">PDF</a></p>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="d num">Oct 2021</p>
+          <div>
+            <h3>Rethinking Dating Apps as Sexual Consent Apps: A New Use Case for AI-Mediated Communication</h3>
+            <p class="b">First author, principal investigator · Companion Publication of CSCW 2021</p>
+            <p class="links"><a href="https://dl.acm.org/doi/10.1145/3462204.3481770">ACM Digital Library</a><a href="papers/Rethinking%20Dating%20Apps%20as%20Sexual%20Consent%20Apps%20-%20A%20New%20Use%20Case%20for%20AI-Mediated%20Communication.pdf">PDF</a></p>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="d num">Apr 2021</p>
+          <div>
+            <h3>Computer-Mediated Consent to Sex: The Context of Tinder</h3>
+            <p class="b">Second author · Proceedings of the ACM on Human-Computer Interaction (CSCW)</p>
+            <p class="awards"><a class="chip award" href="https://programs.sigchi.org/cscw/2021/program/content/64017">CSCW 2021 Best Paper Award</a><a class="chip award" href="https://programs.sigchi.org/cscw/2021/program/content/64017">CSCW 2021 Impact Recognition Award</a></p>
+            <p class="links"><a href="https://dl.acm.org/doi/10.1145/3449288">ACM Digital Library</a><a href="papers/Computer-Mediated%20Consent%20to%20Sex%20-%20The%20Context%20of%20Tinder.pdf">PDF</a><a href="https://www.youtube.com/watch?v=1UAr6ApdZAc">Conference talk</a></p>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="d num">Oct 2020</p>
+          <div>
+            <h3>Supporting Women in Online Dating with a Messaging Interface that Improves their Face-to-Face Meeting Decisions</h3>
+            <p class="b">Co-author · Conference on Computer-Supported Cooperative Work and Social Computing</p>
+            <p class="links"><a href="https://dl.acm.org/doi/10.1145/3415208">ACM Digital Library</a><a href="papers/Supporting%20Women%20in%20Online%20Dating%20with%20a%20Messaging%20Interface%20that%20Improves%20their%20Face-to-Face%20Meeting%20Decisions.pdf">PDF</a></p>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="d num">Oct 2019</p>
+          <div>
+            <h3>Towards a Taxonomy of Social VR Application Design</h3>
+            <p class="b">Co-author · Annual Symposium on Computer-Human Interaction in Play (CHI PLAY)</p>
+            <p class="links"><a href="https://dl.acm.org/doi/10.1145/3341215.3356271">ACM Digital Library</a><a href="papers/Towards%20a%20Taxonomy%20of%20Social%20VR%20Application%20Design.pdf">PDF</a></p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Skills -->
+    <section class="sec" id="skills" aria-labelledby="skills-h">
+      <div class="sec-h"><h2 id="skills-h">Capabilities</h2></div>
+      <div class="caps">
+        <div><h3>Infrastructure &amp; Systems</h3><ul><li>Windows Server</li><li>Active Directory</li><li>Group Policy</li><li>DNS / DHCP</li><li>RADIUS &amp; VPN</li><li>Firewalls &amp; switching</li><li>Wi-Fi (Ubiquiti)</li><li>Technical documentation</li></ul></div>
+        <div><h3>Software Development</h3><ul><li>Python</li><li>Flask</li><li>Selenium</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Android</li><li>AWS EC2</li><li>Node-RED</li></ul></div>
+        <div><h3>Research &amp; Design</h3><ul><li>Qualitative research</li><li>Participatory design</li><li>Grounded theory</li><li>Surveys (Qualtrics)</li><li>Figma &amp; Adobe XD</li><li>Usability testing</li><li>Requirements engineering</li><li>UML &amp; data modeling</li></ul></div>
+        <div><h3>Practice</h3><ul><li>Agile Scrum</li><li>Volunteer program management</li><li>Animal welfare (TNR)</li><li>Technical &amp; academic writing</li><li>Team leadership</li><li>Staff training</li><li>Jira</li><li>Live-stream production</li></ul></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="sec" id="about" aria-labelledby="about-h">
+      <div class="sec-h"><h2 id="about-h">About</h2></div>
+      <div class="about">
+        <div>
+          <p>I recently earned my Master of Science in Computer Science from Oakland University. Across my graduate and undergraduate years I worked in the Human-Computer Interaction lab and led a research team of four. My thesis focused on designing online dating with a focus on user safety and AI-mediated communication.</p>
+          <p>I have spent over thirteen years in network engineering and system administration and 10 years of software engineering. I also have seven years of sales and customer service experience.</p>
+          <p>Today I'm a Systems Engineer at Rocket, and the Trap-Neuter-Return Program Director at Detroit Alley Cats, a volunteer-run animal welfare nonprofit.</p>
+        </div>
+        <div>
+          <h3>Education</h3>
+          <ol class="edu">
+            <li><b>M.S. Computer Science, Human-Computer Interaction</b><span>Oakland University, Rochester, MI · Completed 2023</span></li>
+            <li><b>B.S. Computer Science, HCI &amp; System Administration</b><span>Oakland University, Rochester, MI · Dec 2019</span></li>
+          </ol>
+          <h3 class="gap">Elsewhere</h3>
+          <p class="links"><a href="resume/Nick%20Furlo%20Resume.pdf">Résumé PDF</a><a href="https://www.linkedin.com/in/nickfurlo/">LinkedIn</a><a href="https://github.com/NickFurlo">GitHub</a><a href="https://www.researchgate.net/profile/Nick-Furlo?ev=hdr_xprf">ResearchGate</a><a href="https://dl.acm.org/profile/99659475209">ACM Digital Library</a></p>
+        </div>
       </div>
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="section wrap contact" aria-labelledby="contact-title">
-      <p class="section-num" aria-hidden="true">06</p>
-      <div class="section-body">
-        <h2 id="contact-title">Let's build something together</h2>
-        <p class="section-intro">Hiring, contracting, or just want to say hi? Email is the best way to reach me.</p>
-        <p><a class="btn btn-primary" href="mailto:nickbfurlo@gmail.com">nickbfurlo@gmail.com</a></p>
+    <section class="close" id="contact" aria-labelledby="contact-h">
+      <div>
+        <h2 id="contact-h">Need someone who keeps things running?</h2>
+        <p>Hiring, contracting, or a rescue partnership. Email is the fastest way to reach me.</p>
       </div>
+      <a class="btn" href="mailto:nickbfurlo@gmail.com">nickbfurlo@gmail.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a>
     </section>
-  </main>
 
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p>© <span id="year">2026</span> Nick Furlo</p>
-      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
-    </div>
-  </footer>
+    <footer class="foot"><span>© <span id="year">2026</span> Nick Furlo</span><a href="#main">Back to top</a></footer>
+  </main>
 
   <script src="js/main.js"></script>
 </body>

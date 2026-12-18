@@ -1,0 +1,71 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "mockups/a-rack/index.html"
+        ],
+        "createdAt": "2026-12-18T00:11:16.969Z",
+        "reason": "Claude: static read misses rendered sizes; headings render 6-9rem display vs 16px body, verified in browser screenshots"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "mockups/b-intake/index.html"
+        ],
+        "createdAt": "2026-12-18T00:11:17.143Z",
+        "reason": "Claude: static read misses rendered sizes; headings render 6-9rem display vs 16px body, verified in browser screenshots"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "mockups/c-sides/index.html"
+        ],
+        "createdAt": "2026-12-18T00:11:17.329Z",
+        "reason": "Claude: static read misses rendered sizes; headings render 6-9rem display vs 16px body, verified in browser screenshots"
+      },
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "mockups/e-status/index.html"
+        ],
+        "createdAt": "2026-12-18T00:19:10.804Z",
+        "reason": "Claude: the repeating gradient draws the career timeline's year gridlines, a functional chart axis"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "mockups/e-status/index.html"
+        ],
+        "createdAt": "2026-12-18T00:19:10.971Z",
+        "reason": "Claude: static read misses rendered sizes; h1 renders ~70px vs 16px body in screenshots"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "mockups/f-report/index.html"
+        ],
+        "createdAt": "2026-12-18T00:19:11.161Z",
+        "reason": "Claude: full-bleed color chapters inset content via the .wrap gutter child; verified in screenshots"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-18T00:26:34.947Z",
+        "reason": "Claude: static read misses rendered sizes; h1 renders ~70px and section h2s ~29px vs 16px body, verified in captures"
+      }
+    ]
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T12:00:00Z",
+  "title": "Design System: Nick Furlo",
+  "extensions": {
+    "colorMeta": {
+      "graphite-ground": {
+        "role": "neutral",
+        "displayName": "Graphite Ground",
+        "canonical": "#0e1013",
+        "tonalRamp": [
+          "#000000",
+          "#0e1013",
+          "#15181c",
+          "#1b1f24",
+          "#272c33",
+          "#4a525c",
+          "#9ba3ad",
+          "#e8eaed"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "canonical": "#15181c",
+        "tonalRamp": [
+          "#0e1013",
+          "#15181c",
+          "#1b1f24",
+          "#22272d",
+          "#272c33",
+          "#333a42",
+          "#4a525c",
+          "#9ba3ad"
+        ]
+      },
+      "panel-raised": {
+        "role": "neutral",
+        "displayName": "Panel Raised",
+        "canonical": "#1b1f24",
+        "tonalRamp": [
+          "#0e1013",
+          "#15181c",
+          "#1b1f24",
+          "#22272d",
+          "#272c33",
+          "#333a42",
+          "#4a525c",
+          "#9ba3ad"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#272c33",
+        "tonalRamp": [
+          "#15181c",
+          "#1b1f24",
+          "#272c33",
+          "#333a42",
+          "#4a525c",
+          "#6b737d",
+          "#9ba3ad",
+          "#c9ced4"
+        ]
+      },
+      "signal-white": {
+        "role": "neutral",
+        "displayName": "Signal White",
+        "canonical": "#e8eaed",
+        "tonalRamp": [
+          "#272c33",
+          "#4a525c",
+          "#6b737d",
+          "#9ba3ad",
+          "#c9ced4",
+          "#e8eaed",
+          "#f3f4f6",
+          "#ffffff"
+        ]
+      },
+      "slate-muted": {
+        "role": "neutral",
+        "displayName": "Slate Muted",
+        "canonical": "#9ba3ad",
+        "tonalRamp": [
+          "#272c33",
+          "#3a4048",
+          "#4a525c",
+          "#6b737d",
+          "#9ba3ad",
+          "#b8bec6",
+          "#d3d7dc",
+          "#eceef1"
+        ]
+      },
+      "operational-green": {
+        "role": "primary",
+        "displayName": "Operational Green",
+        "canonical": "#3fb96b",
+        "tonalRamp": [
+          "#06140b",
+          "#0f3a1f",
+          "#18592f",
+          "#237d43",
+          "#3fb96b",
+          "#6fd08f",
+          "#a3e2b7",
+          "#daf4e2"
+        ]
+      },
+      "infra-blue": {
+        "role": "secondary",
+        "displayName": "Infra Blue",
+        "canonical": "#5aa2f5",
+        "tonalRamp": [
+          "#0a1a2e",
+          "#123257",
+          "#1b4d86",
+          "#2a6bbd",
+          "#5aa2f5",
+          "#86bcf8",
+          "#b5d6fb",
+          "#e2effd"
+        ]
+      },
+      "rescue-amber": {
+        "role": "secondary",
+        "displayName": "Rescue Amber",
+        "canonical": "#e9a23b",
+        "tonalRamp": [
+          "#2a1a05",
+          "#4e310b",
+          "#7a4d12",
+          "#a96d1c",
+          "#e9a23b",
+          "#f0bd6f",
+          "#f6d6a6",
+          "#fcf0dc"
+        ]
+      },
+      "research-violet": {
+        "role": "secondary",
+        "displayName": "Research Violet",
+        "canonical": "#b294f2",
+        "tonalRamp": [
+          "#1c1230",
+          "#33215a",
+          "#4e3588",
+          "#7556c4",
+          "#b294f2",
+          "#c8b3f6",
+          "#ddd0f9",
+          "#f2ecfd"
+        ]
+      },
+      "award-gold": {
+        "role": "tertiary",
+        "displayName": "Award Gold",
+        "canonical": "#f0c76a",
+        "tonalRamp": [
+          "#2b2005",
+          "#4f3c0d",
+          "#7a5d17",
+          "#ad8728",
+          "#f0c76a",
+          "#f4d793",
+          "#f8e6bd",
+          "#fcf5e4"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name in the intro only."
+      },
+      "headline-close": {
+        "displayName": "Headline Close",
+        "purpose": "Contact panel heading only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Intro sub, max 46ch."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Current-role titles; About lead paragraph at 400."
+      },
+      "status": {
+        "displayName": "Status",
+        "purpose": "The 'N roles in service' banner line."
+      },
+      "title-entry": {
+        "displayName": "Title Entry",
+        "purpose": "Changelog entry and project titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading copy, capped at 62-70ch."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Role descriptions, responsibility lists, button labels, capability/About sub-headings."
+      },
+      "label-nav": {
+        "displayName": "Label Nav",
+        "purpose": "Header section links; capability list items."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Section side-notes, project role lines, link rows."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "KPI rows, disclosure summaries, timeline labels, education detail."
+      },
+      "meta-sm": {
+        "displayName": "Meta Small",
+        "purpose": "Small header button, footer, phone nav links."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Operational state label, timeline legend."
+      },
+      "date": {
+        "displayName": "Date (Mono)",
+        "purpose": "Changelog date column; narrow-screen timeline labels."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Portrait caption, banner Updated stamp, timeline org/date line."
+      },
+      "flag": {
+        "displayName": "Flag",
+        "purpose": "Track-colored note under a project date, Figtree."
+      },
+      "chip": {
+        "displayName": "Chip",
+        "purpose": "Award chips, Figtree 600."
+      },
+      "data": {
+        "displayName": "Data (Mono)",
+        "purpose": "Stack tags; tabular numerals."
+      },
+      "axis": {
+        "displayName": "Axis (Mono)",
+        "purpose": "Timeline year axis."
+      }
+    },
+    "shadows": [
+      {
+        "name": "portrait-offset",
+        "value": "14px 14px 0 rgba(63, 185, 107, .14), 0 0 0 1px rgba(63, 185, 107, .14)",
+        "purpose": "Intro portrait only; owner-sanctioned carry-over from the previous site. Not a general elevation token."
+      },
+      {
+        "name": "header-glass",
+        "value": "backdrop-filter: saturate(140%) blur(10px); background: rgba(14, 16, 19, .92)",
+        "purpose": "Sticky header only."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 2px solid #3fb96b; outline-offset: 3px; border-radius: 3px",
+        "purpose": "Global :focus-visible."
+      }
+    ],
+    "motion": [
+      {
+        "name": "timeline-grow",
+        "value": "grow .9s cubic-bezier(.16, 1, .3, 1) both; delay index * 60ms",
+        "purpose": "Career timeline bars scale in from the left once when the chart enters view; none under reduced motion."
+      },
+      {
+        "name": "nudge",
+        "value": "transform .25s cubic-bezier(.2, .8, .2, 1)",
+        "purpose": "Button arrow nudges 3px right; disclosure chevron rotates 90deg (.2s)."
+      },
+      {
+        "name": "color-state",
+        "value": "color / border-color / background-color .2s",
+        "purpose": "Hover color changes on links and buttons."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "52rem"
+      },
+      {
+        "name": "phone",
+        "value": "36rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Solid white action, used for Email Nick and the contact address.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Email Nick <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: .5rem; padding: .65rem 1.05rem; border-radius: 8px; font: 700 .95rem/1.2 Figtree, 'Segoe UI', system-ui, sans-serif; text-decoration: none; background: #e8eaed; color: #0e1013; transition: background-color .2s; } .ds-btn svg { width: 1rem; height: 1rem; transition: transform .25s cubic-bezier(.2,.8,.2,1); } .ds-btn:hover { background: #fff; } .ds-btn:hover svg { transform: translateX(3px); } .ds-btn:focus-visible { outline: 2px solid #3fb96b; outline-offset: 3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action (Résumé) beside the primary button.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\">Résumé</a>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; padding: .65rem 1.05rem; border-radius: 8px; font: 700 .95rem/1.2 Figtree, 'Segoe UI', system-ui, sans-serif; text-decoration: none; background: transparent; color: #e8eaed; border: 1px solid #272c33; transition: border-color .2s; } .ds-btn-ghost:hover { border-color: #9ba3ad; } .ds-btn-ghost:focus-visible { outline: 2px solid #3fb96b; outline-offset: 3px; }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "description": "Sticky graphite header with muted section links; the in-view section turns white.",
+      "html": "<header class=\"ds-top\"><span class=\"ds-brand\">Nick Furlo</span><nav><a href=\"#\" aria-current=\"true\">Timeline</a><a href=\"#\">Experience</a><a href=\"#\">Projects</a></nav></header>",
+      "css": ".ds-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 3.75rem; padding: 0 1.25rem; background: rgba(14,16,19,.92); border-bottom: 1px solid #272c33; font-family: Figtree, 'Segoe UI', system-ui, sans-serif; } .ds-brand { font-weight: 700; color: #e8eaed; } .ds-top nav { display: flex; gap: 1.4rem; } .ds-top nav a { color: #9ba3ad; font-weight: 500; font-size: .93rem; text-decoration: none; } .ds-top nav a:hover, .ds-top nav a[aria-current=\"true\"] { color: #e8eaed; } .ds-top nav a:focus-visible { outline: 2px solid #3fb96b; outline-offset: 3px; border-radius: 3px; }"
+    },
+    {
+      "name": "Chip",
+      "kind": "chip",
+      "refersTo": "chip-award",
+      "description": "Figtree award chip on publications, gold text and border; fills on hover. Sits below the title.",
+      "html": "<a class=\"ds-chip ds-chip-award\" href=\"#\">CSCW 2021 Best Paper Award</a> <a class=\"ds-chip ds-chip-award\" href=\"#\">CSCW 2021 Impact Recognition Award</a>",
+      "css": ".ds-chip { display: inline-block; font: 600 .75rem/1 Figtree, 'Segoe UI', system-ui, sans-serif; letter-spacing: .02em; padding: .3rem .5rem; border-radius: 5px; border: 1px solid #272c33; color: #9ba3ad; text-decoration: none; } .ds-chip-award { color: #f0c76a; border-color: rgba(240,199,106,.45); transition: background-color .2s; } .ds-chip-award:hover { background: rgba(240,199,106,.12); } .ds-chip-award:focus-visible { outline: 2px solid #3fb96b; outline-offset: 3px; border-radius: 3px; }"
+    },
+    {
+      "name": "Status Banner + Role Row",
+      "kind": "custom",
+      "refersTo": "status-banner",
+      "description": "Signature: green 'in service' banner opening a bordered panel of current roles with mono KPIs.",
+      "html": "<div class=\"ds-banner\"><p><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9.5\"/><path d=\"M7.5 12.5l3 3 6-6.5\"/></svg>2 roles in service</p><span class=\"ds-when\">Updated Dec 2026</span></div><div class=\"ds-comps\"><article class=\"ds-comp\" style=\"--c:#5aa2f5\"><h3><span class=\"ds-track\"></span>Systems Engineer <span class=\"ds-org\">Rocket</span></h3><span class=\"ds-state\">Operational</span><p class=\"ds-kpis\"><span><b>2,000+</b>users</span><span><b>7</b>companies</span><span><b class=\"ds-word\">Windows RDS</b></span></p></article></div>",
+      "css": ".ds-banner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.25rem; border-radius: 12px 12px 0 0; background: rgba(63,185,107,.14); border: 1px solid rgba(63,185,107,.4); font-family: Figtree, 'Segoe UI', system-ui, sans-serif; color: #e8eaed; } .ds-banner p { display: flex; align-items: center; gap: .7rem; margin: 0; font-weight: 700; font-size: 1.1rem; } .ds-banner svg { width: 1.4rem; height: 1.4rem; color: #3fb96b; } .ds-when { font: .8rem 'JetBrains Mono', monospace; color: #9ba3ad; } .ds-comps { border: 1px solid #272c33; border-top: 0; border-radius: 0 0 12px 12px; background: #15181c; font-family: Figtree, 'Segoe UI', system-ui, sans-serif; color: #e8eaed; } .ds-comp { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .3rem 1.5rem; padding: 1.25rem; } .ds-comp h3 { margin: 0; font-size: 1.15rem; font-weight: 700; letter-spacing: -.01em; line-height: 1.35; } .ds-track { display: inline-block; width: .6rem; height: .6rem; border-radius: 2px; background: var(--c); margin-right: .6rem; vertical-align: .12em; } .ds-org { color: #9ba3ad; font-weight: 500; } .ds-org::before { content: ' \\00b7  '; } .ds-state { align-self: start; display: inline-flex; align-items: center; gap: .45rem; font-size: .85rem; font-weight: 600; color: #3fb96b; } .ds-state::before { content: ''; width: .5rem; height: .5rem; border-radius: 50%; background: #3fb96b; } .ds-kpis { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; margin: .55rem 0 0; font-size: .9rem; color: #9ba3ad; } .ds-kpis b { color: #e8eaed; font-family: 'JetBrains Mono', monospace; font-weight: 600; margin-right: .35rem; } .ds-kpis b.ds-word { font-family: Figtree, 'Segoe UI', system-ui, sans-serif; }"
+    },
+    {
+      "name": "Career Timeline",
+      "kind": "custom",
+      "description": "Signature: one bar per role on a shared year axis, colored by track; current roles end in a white tick; bars grow in once.",
+      "html": "<div class=\"ds-tl\"><div class=\"ds-row\"><p>System Administrator<small>Oakland University</small></p><div class=\"ds-trk\"><span class=\"ds-bar\" style=\"--l:5%;--w:18%;--c:#5aa2f5\"></span></div></div><div class=\"ds-row\"><p>HCI Researcher<small>Oakland University</small></p><div class=\"ds-trk\"><span class=\"ds-bar\" style=\"--l:36%;--w:34%;--c:#b294f2\"></span></div></div><div class=\"ds-row\"><p>TNR Program Director<small>Detroit Alley Cats</small></p><div class=\"ds-trk\"><span class=\"ds-bar ds-open\" style=\"--l:93%;--w:7%;--c:#e9a23b\"></span></div></div></div>",
+      "css": ".ds-tl { border: 1px solid #272c33; border-radius: 12px; background: #15181c; padding: 1.25rem; font-family: Figtree, 'Segoe UI', system-ui, sans-serif; color: #e8eaed; } .ds-row { display: grid; grid-template-columns: 12rem minmax(0,1fr); gap: 1rem; align-items: center; padding: .38rem 0; } .ds-row p { margin: 0; font-size: .9rem; line-height: 1.32; } .ds-row small { display: block; color: #9ba3ad; font-size: .8rem; } .ds-trk { position: relative; height: 1.15rem; border-radius: 3px; background: linear-gradient(90deg, #272c33 1px, transparent 1px) 0 0 / calc(100% / 12) 100%; } .ds-bar { position: absolute; top: 0; bottom: 0; left: var(--l); width: var(--w); min-width: 4px; background: var(--c); border-radius: 3px; transform-origin: left; } .ds-open::after { content: ''; position: absolute; right: -1px; top: -3px; bottom: -3px; width: 3px; border-radius: 2px; background: #e8eaed; } @media (prefers-reduced-motion: no-preference) { .ds-bar { animation: ds-grow .9s cubic-bezier(.16,1,.3,1) both; } @keyframes ds-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } } }"
+    },
+    {
+      "name": "Changelog Entry Panel",
+      "kind": "card",
+      "refersTo": "list-panel",
+      "description": "Bordered list panel of rows: mono date column (with an optional track-colored flag) beside title, muted role line, body, dash bullets and stack tags.",
+      "html": "<ol class=\"ds-log\"><li class=\"ds-entry\" style=\"--c:#e9a23b\"><p class=\"ds-d\">2026<span class=\"ds-feat\">Featured · in production</span></p><div><h3>Detroit Alley Cats TNR Web App</h3><p class=\"ds-role\">Design, engineering, and maintenance</p><p class=\"ds-b\">A mobile-first web app that runs a Trap-Neuter-Return program.</p><ul class=\"ds-stack\"><li>PostgreSQL</li><li>Node.js</li></ul></div></li><li class=\"ds-entry\"><p class=\"ds-d\">2019 – 2023</p><div><h3>HCI Researcher <span class=\"ds-org\">· Oakland University</span></h3></div></li></ol>",
+      "css": ".ds-log { list-style: none; margin: 0; padding: 0; border: 1px solid #272c33; border-radius: 12px; background: #15181c; font-family: Figtree, 'Segoe UI', system-ui, sans-serif; color: #e8eaed; } .ds-entry { display: grid; grid-template-columns: 8.5rem minmax(0,1fr); gap: 1.25rem; padding: 1.2rem 1.25rem; border-top: 1px solid #272c33; } .ds-entry:first-child { border-top: 0; } .ds-d { margin: 0; padding-top: .2rem; color: #9ba3ad; font: .82rem 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; } .ds-feat { display: block; margin-top: .35rem; font: 600 .78rem/1.3 Figtree, 'Segoe UI', system-ui, sans-serif; color: var(--c); } .ds-entry h3 { margin: 0; font-size: 1.08rem; line-height: 1.35; font-weight: 700; } .ds-role { margin: .15rem 0 0; color: #9ba3ad; font-size: .92rem; } .ds-org { color: #9ba3ad; font-weight: 500; } .ds-b { margin: .35rem 0 0; color: #9ba3ad; max-width: 68ch; } .ds-stack { list-style: none; margin: .7rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .35rem; } .ds-stack li { font: 500 .75rem/1 'JetBrains Mono', monospace; padding: .32rem .5rem; border-radius: 5px; background: #1b1f24; color: #9ba3ad; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Service Status Page",
+    "overview": "The site reads like the operations status page an IT team trusts. Current roles are services, marked \"Operational\" in green with live figures beside them; thirteen years of work collapse into one career timeline read at a glance; earlier roles, projects and publications are changelog rows. The register is calm, dark and exact: a graphite ground, panels lifted one step, hairline borders, and almost no decoration that is not also data.\n\nDensity is moderate and list-shaped. Content lives in bordered panels divided into rows, never in floating cards or equal-card grids. Color carries meaning only: green means \"current / in service\", and three track colors tag which line of work a row belongs to. Typography is one confident sans for everything people read, with a monospace reserved for figures, dates and data so numbers line up and look measured.\n\nThe system rejects the dark-dev-portfolio hero with a stat row and a grid of equal cards, and it rejects handwriting or novelty faces.",
+    "keyCharacteristics": [
+      "Graphite ground with one-step tonal panels and 1px hairlines.",
+      "Green is a status, not a brand color.",
+      "Three track colors (infra blue, rescue amber, research violet) identify line of work everywhere it appears.",
+      "Figtree for language, JetBrains Mono for numbers.",
+      "Bordered list panels with row dividers; no floating cards.",
+      "One orchestrated motion: the timeline bars grow in once."
+    ],
+    "rules": [
+      {
+        "name": "The Green Means Running Rule",
+        "body": "Operational Green marks only things that are current or in service (and interaction affordances: focus, selection, link hover, skip link). Never use it as decoration, for headings, or for past work.",
+        "section": "colors"
+      },
+      {
+        "name": "The Track Color Rule",
+        "body": "A track color names a line of work. Use the same hue for that line everywhere (role swatch, timeline bar, row flag), and never introduce a fourth track without a fourth line of work.",
+        "section": "colors"
+      },
+      {
+        "name": "The Numbers Are Mono Rule",
+        "body": "Figures, dates, counts and year ranges are set in JetBrains Mono with tabular numerals; prose, labels, chips and word-valued KPIs are never set in mono.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Floating Card Rule",
+        "body": "Nothing casts a shadow to lift off the page. Grouping is shown with a bordered panel and row dividers; the portrait offset is the single owner-sanctioned exception and does not extend to other surfaces.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do group content in bordered list panels (Panel fill, 1px Hairline, 12px radius) divided into rows.",
+      "Do reserve Operational Green for current/in-service status and interaction affordances.",
+      "Do tag every role or project with its track color consistently: infra blue for IT Systems Engineering, rescue amber for Non-Profit Work, research violet for UI/UX Research.",
+      "Do set figures, dates and counts in JetBrains Mono with tabular numerals.",
+      "Do put what Nick did on a project as a muted role line under its title, not as a label above it.",
+      "Do keep motion to the single timeline reveal; every other change is an instant state change.",
+      "Do end every path at the email call to action."
+    ],
+    "donts": [
+      "Don't use floating cards, drop shadows or equal-card grids; the portrait offset is a one-off owner exception.",
+      "Don't use green for decoration, headings or past work.",
+      "Don't fill panels or headings with track colors.",
+      "Don't put labels or chips above titles.",
+      "Don't use handwriting or novelty display faces.",
+      "Don't set prose, labels or chips in the monospace."
+    ]
+  }
+}
